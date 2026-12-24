@@ -623,6 +623,297 @@ def main():
         book["url"] = "p/" + slug + ".html"
         book["excerpt_real"] = exc_short  # preserva "excerpt" original
 
+     ""
+    if sections and sections[0]["body"]:
+        a1 = first_two_sentences(sections[0]["body"][0])
+    if not a1:
+        a1 = "Consulta o guia completo em PDF no fim desta página."
+
+    a2 = sec_answer(1, a1)
+    a3 = sec_answer(2, a1)
+    a4 = sec_answer(3, a1)
+    a5 = "No fim desta página podes baixar o guia completo em PDF de 15 páginas, para ler sem internet."
+
+    return [(q1, a1), (q2, a2), (q3, a3), (q4, a4), (q5, a5)]
+
+def build_faq_html(faqs):
+    parts = []
+    for q, a in faqs:
+        parts.append(
+            '<details class="faq__item">'
+            "<summary>" + html_escape(q) + "</summary>"
+            '<div class="faq__answer">' + html_escape(a) + "</div>"
+            "</details>"
+        )
+    return "\n".join(parts)
+
+def build_faq_schema(faqs):
+    items = []
+    for q, a in faqs:
+        items.append({
+            "@type": "Question",
+            "name": q,
+            "acceptedAnswer": {"@type": "Answer", "text": a},
+        })
+    s = json.dumps(items, ensure_ascii=False)
+    s = s.replace("</", "<\\/")
+    return s
+
+def build_description(answer, fallback_text):
+    src = (answer or fallback_text or "").strip()
+    if not src:
+        return ""
+    if len(src) <= 150:
+        return src
+    cut = src[:150]
+    if " " in cut:
+        cut = cut.rsplit(" ", 1)[0]
+    return cut.rstrip(".,;:") + "…"
+
+def build_reading_time(text):
+    words = len((text or "").split())
+    minutes = max(1, round(words / WORDS_PER_MINUTE))
+    return str(minutes) + " min"
+
+def build_related_html(books, current_idx, current_category):
+    same = []
+    same_ids = set()
+    for i, b in enumerate(books):
+        if i == current_idx or i in same_ids:
+            continue
+        if b.get("_category_slug") == current_category:
+            same.append(b)
+            same_ids.add(i)
+        if len(same) >= 4:
+            break
+    if len(same) < 4:
+        for i, b in enumerate(books):
+            if i == current_idx or i in same_ids:
+                continue
+            same.append(b)
+            same_ids.add(i)
+            if len(same) >= 4:
+                break
+    parts = []
+    for b in same:
+        slug = b.get("_slug") or ""
+        title = b.get("title") or ""
+        cat = b.get("category") or ""
+        exc = b.get("_excerpt_short") or ""
+        parts.append(
+            '<a class="card topic-card" href="../p/' + html_escape(slug) + '.html">'
+            '<div class="topic-card__cover" aria-hidden="true">'
+            '<span class="topic-card__cover-text">' + html_escape(title) + "</span>"
+            "</div>"
+            '<div class="topic-card__body">'
+            '<span class="topic-card__category">' + html_escape(cat) + "</span>"
+            '<h3 class="topic-card__title">' + html_escape(title) + "</h3>"
+            + ('<p class="topic-card__excerpt">' + html_escape(exc) + "</p>" if exc else "")
+            + "</div></a>"
+        )
+    return "\n".join(parts)
+
+def pick_video(videos, category_slug):
+    if not videos or not category_slug:
+        return None
+    for v in videos.get(category_slug, []) or []:
+        if v.get("youtube_id"):
+            return v
+    return None
+
+def remove_video_block(html):
+    return re.sub(
+        r"<!--\s*VIDEO_INICIO\s*-->.*?<!--\s*VIDEO_FIM\s*-->",
+        "",
+        html,
+        flags=re.DOTALL,
+    )
+
+def preprocess_template_for_json(template):
+    """
+    Dentro de blocos <script type="application/ld+json">, troca {{TITLE}} e
+    {{DESCRIPTION}} por versões JSON-safe ({{TITLE_JSON}}, {{DESCRIPTION_JSON}}).
+    Fora dos blocos, ficam como estão (para escape HTML).
+    """
+    def replace_in_block(match):
+        block = match.group(0)
+        block = re.sub(r"\{\{\s*TITLE\s*\}\}", "{{TITLE_JSON}}", block)
+        block = re.sub(r"\{\{\s*DESCRIPTION\s*\}\}", "{{DESCRIPTION_JSON}}", block)
+        return block
+
+    return re.sub(
+        r'<script type="application/ld\+json">.*?</script>',
+        replace_in_block,
+        template,
+        flags=re.DOTALL,
+    )
+
+def replace_placeholders(template, mapping):
+    out = template
+    for k, v in mapping.items():
+        out = out.replace("{{" + k + "}}", str(v))
+    return out
+
+def find_leftover_placeholders(html):
+    return re.findall(r"\{\{[A-Z0-9_]+\}\}", html or "")
+
+# ------------------------------------------------------------
+# Main
+# ------------------------------------------------------------
+
+def main():
+    if not os.path.exists(BOOKS_FILE):
+        print("ERRO: falta " + BOOKS_FILE)
+        sys.exit(1)
+    if not os.path.exists(PAGE_TEMPLATE):
+        print("ERRO: falta " + PAGE_TEMPLATE)
+        sys.exit(1)
+
+    with open(BOOKS_FILE, "r", encoding="utf-8") as f:
+        books = json.load(f)
+
+    with open(PAGE_TEMPLATE, "r", encoding="utf-8") as f:
+        template = f.read()
+
+    template = preprocess_template_for_json(template)
+
+    videos = {}
+    if os.path.exists(VIDEOS_FILE):
+        try:
+            with open(VIDEOS_FILE, "r", encoding="utf-8") as f:
+                videos = json.load(f) or {}
+        except Exception:
+            videos = {}
+
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+
+    # Pré-cálculo determinístico de slug e category_slug
+    for b in books:
+        b["_slug"] = slugify(b.get("title") or "") + "-" + str(b.get("id") or "0")
+        b["_category_slug"] = category_slugify(b.get("category") or "")
+        b.setdefault("_excerpt_short", "")
+
+    today = date.today().isoformat()
+
+    report = {"generated": [], "failed": [], "short_text": []}
+
+    total = len(books)
+    for idx, book in enumerate(books, start=1):
+        title = (book.get("title") or "").strip() or "Sem título"
+        category = (book.get("category") or "").strip() or "Geral"
+        category_slug = book["_category_slug"]
+        slug = book["_slug"]
+        bid = book.get("id")
+
+        print("[" + str(idx) + "/" + str(total) + "] " + str(bid) + " — " + title)
+
+        # 1. ID do Drive
+        file_id = extract_drive_id(book.get("drive") or "")
+        if not file_id:
+            report["failed"].append(str(bid) + " (" + title + ") — sem ID do Drive")
+            print("   x sem ID do Drive")
+            continue
+
+        # 2. Download
+        pdf_bytes = download_pdf(file_id)
+        if not pdf_bytes:
+            report["failed"].append(str(bid) + " (" + title + ") — download falhou")
+            print("   x download falhou")
+            continue
+
+        # 3. Texto
+        pages = extract_text_pages(pdf_bytes)
+        if not pages:
+            report["failed"].append(str(bid) + " (" + title + ") — PDF sem texto extraível")
+            print("   x PDF sem texto")
+            continue
+
+        useful_text = useful_text_from_pages(pages)
+        paragraphs = split_paragraphs(useful_text)
+        total_words = len(useful_text.split())
+
+        if not paragraphs:
+            report["failed"].append(
+                str(bid) + " (" + title + ") — sem parágrafos utilizáveis (" + str(total_words) + " palavras)"
+            )
+            print("   x sem parágrafos")
+            continue
+
+        if total_words < MIN_WORDS_SHORT or len(paragraphs) < 3:
+            report["short_text"].append(
+                str(bid) + " (" + title + ") — " + str(total_words) + " palavras"
+            )
+            print("   ~ texto curto (" + str(total_words) + " palavras)")
+
+        # 4. Blocos
+        sections = build_sections(paragraphs, MAX_SECTIONS)
+        answer = build_answer(useful_text)
+        content_html = build_content_html(sections)
+        toc_html = build_toc_html(sections)
+        faqs = build_faq(title, category_slug, sections)
+        faq_html = build_faq_html(faqs)
+        faq_schema = build_faq_schema(faqs)
+        description = build_description(answer, useful_text)
+        reading_time = build_reading_time(useful_text)
+        related_html = build_related_html(books, idx - 1, category_slug)
+        video = pick_video(videos, category_slug)
+
+        exc_short = (
+            description[:120].rstrip(".,;:") + "…"
+            if len(description) > 120
+            else description
+        )
+        book["_excerpt_short"] = exc_short
+
+        # 5. Mapa de substituição
+        mapping = {
+            "TITLE": html_escape(title),
+            "TITLE_JSON": json_escape_string(title),
+            "DESCRIPTION": html_escape(description),
+            "DESCRIPTION_JSON": json_escape_string(description),
+            "CATEGORY": html_escape(category),
+            "CATEGORY_SLUG": category_slug,
+            "SLUG": slug,
+            "ANSWER": html_escape(answer),
+            "CONTENT": content_html,
+            "FAQ_HTML": faq_html,
+            "FAQ_SCHEMA": faq_schema,
+            "VIDEO_ID": (video["youtube_id"] if video else ""),
+            "VIDEO_TITLE": (html_escape(video.get("title") or "") if video else ""),
+            "PDF_EXEIO_URL": html_escape(book.get("pdf") or "#"),
+            "RELATED_HTML": related_html,
+            "READING_TIME": reading_time,
+            "DATE": today,
+            "TOC_HTML": toc_html,
+        }
+
+        html = replace_placeholders(template, mapping)
+        if not video:
+            html = remove_video_block(html)
+
+        leftovers = find_leftover_placeholders(html)
+        if leftovers:
+            report["failed"].append(
+                str(bid) + " (" + title + ") — marcadores restantes: " + str(sorted(set(leftovers)))
+            )
+            print("   x marcadores restantes: " + str(leftovers))
+            continue
+
+        # 6. Gravar
+        out_path = os.path.join(OUTPUT_DIR, slug + ".html")
+        try:
+            with open(out_path, "w", encoding="utf-8") as f:
+                f.write(html)
+        except Exception as e:
+            report["failed"].append(str(bid) + " (" + title + ") — erro ao gravar: " + str(e))
+            print("   x erro ao gravar: " + str(e))
+            continue
+
+        # 7. Atualizar campos do book
+        book["slug"] = slug
+        book["url"] = "p/" + slug + ".html"
+        book["excerpt_real"] = exc_short  # preserva "excerpt" original
+
         report["generated"].append(str(bid) + " -> " + slug)
         print("   ok " + OUTPUT_DIR + "/" + slug + ".html")
 
