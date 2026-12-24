@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- SEO principal -->
+  <title>ORBIS — Tudo o que o mundo procura, num só lugar</title>
+  <meta name="description" content="Pesquisa gratuita com respostas diretas, guias completos em PDF de 15 páginas e ferramentas práticas. Grátis, para o mundo inteiro.">
+  <meta name="author" content="ORBIS">
+  <meta name="robots" content="index,follow">
+
+  <!-- Cor da barra do browser (claro/escuro) -->
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+
+  <!-- URL canónica (troca o domínio quando tiveres o teu) -->
+  <link rel="canonical" href="https://orbis.pages.dev/">
+
+  <!-- Open Graph (WhatsApp, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ORBIS">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:title" content="ORBIS — Tudo o que o mundo procura, num só lugar">
+  <meta property="og:description" content="Pesquisa gratuita com respostas diretas, guias completos em PDF de 15 páginas e ferramentas práticas. Grátis, para o mundo inteiro.">
+  <meta property="og:url" content="https://orbis.pages.dev/">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ORBIS — Tudo o que o mundo procura, num só lugar">
+  <meta name="twitter:description" content="Pesquisa gratuita com respostas diretas, guias completos em PDF de 15 páginas e ferramentas práticas.">
+
+  <!-- Favicon leve (emoji em SVG inline) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
+
+  <!-- Estilos e script (script no fim, com defer) -->
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <!-- Acessibilidade: saltar para o conteúdo -->
+  <a class="skip-link" href="#main">Saltar para o conteúdo</a>
+
+  <!-- ============ CABEÇALHO FIXO ============ -->
+  <header class="header">
+    <div class="header__inner">
+
+      <!-- Logo ORBIS com ponto dourado -->
+      <a class="logo" href="index.html" aria-label="ORBIS — Início">
+        <span class="logo__dot" aria-hidden="true"></span>ORBIS
+      </a>
+
+      <!-- Pesquisa no centro (cabeçalho) -->
+      <div class="header__search">
+        <div class="search">
+          <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            class="search__input"
+            id="search-input"
+            type="search"
+            placeholder="Pesquisar no ORBIS"
+            aria-label="Pesquisar no ORBIS"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            enterkeyhint="search">
+          <button
+            class="search__clear"
+            id="search-clear"
+            type="button"
+            aria-label="Limpar pesquisa">×</button>
+          <div
+            class="search__suggestions"
+            id="search-suggestions"
+            role="listbox"
+            aria-label="Sugestões de pesquisa"></div>
+        </div>
+      </div>
+
+      <!-- Botão Menu (simples, scroll para categorias; app.js pode melhorar) -->
+      <div class="header__menu">
+        <a class="menu-button" id="menu-button" href="#categorias" aria-label="Abrir menu">Menu</a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ============ CONTEÚDO PRINCIPAL ============ -->
+  <main id="main">
+
+    <!-- ---------- HERO ---------- -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero__title">Encontra o que procuras.</h1>
+        <p class="hero__subtitle">Tudo o que o mundo procura, num só lugar. Grátis, para o mundo inteiro.</p>
+
+        <div class="hero__search">
+          <div class="search">
+            <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              class="search__input"
+              id="hero-search-input"
+              type="search"
+              placeholder="O que procuras hoje?"
+              aria-label="Pesquisar no ORBIS"
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              enterkeyhint="search">
+            <button
+              class="search__clear"
+              id="hero-search-clear"
+              type="button"
+              aria-label="Limpar pesquisa">×</button>
+            <div
+              class="search__suggestions"
+              id="hero-search-suggestions"
+              role="listbox"
+              aria-label="Sugestões de pesquisa"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- CATEGORIAS (8) ---------- -->
+    <section class="section" id="categorias" aria-labelledby="categorias-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="categorias-title">Explorar por tema</h2>
+        </div>
+
+        <div class="grid grid--4" id="categories-grid">
+
+          <a class="card category-card" href="#temas" data-category="ia-tecnologia">
+            <div>
+              <div class="category-card__name">IA e tecnologia</div>
+              <div class="category-card__count">Ver guias</div>
+            </div>
+            <div class="category-card__bar" aria-hidden="true"></div>
+          </a>
+
+          <a class="card category-card" href="#temas" data-category="saude-bem-estar">
+            <div>
+              <div class="category-card__name">Saúde e bem-estar</div>
+              <div class="category-card__count">Ver guias</div>
+            </div>
+            <div class="category-card__bar" aria-hidden="true"></div>
+          </a>
+
+          <a class="card category-card" href="#temas" data-category="negocios-empreendedorismo">
+            <div>
+              <div class="category-card__name">Negócios e empreendedorismo</div>
+              <div class="category-card__count">Ver guias</div>
+            </div>
+            <div class="category-card__bar" aria-hidden="true"></div>
+          </a>
+
+          <a class="card category-card" href="#temas" data-category="financas-pessoais">
+            <div>
+              <div class="category-card__name">Finanças pessoais</div>
+              <div class="category-card__count">Ver guias</div>
+            </div>
+            <div class="category-card__bar" aria-hidden="true"></div>
+          </a>
+
+          <a class="card category-card" href="#temas" data-category="desenvolvimento-pessoal">
+            <div>
+              <div class="category-card__name">Desenvolvimento pessoal</div>
+              <div class="category-card__count">Ver guias</div>
+            </div>
+            <div class="category-card__bar" aria-hidden="true"></div>
+          </a>
+
+          <a class="card category-card" href="#temas" data-category="educacao-aprendizagem">
+            <div>
+              <div class="category-card__name">Educação e aprendizagem</div>
+              <div class="category-card__count">Ver guias</div>
+            </div>
+            <div class="category-card__bar" aria-hidden="true"></div>
+          </a>
+
+          <a class="card category-card" href="#temas" data-category="psicologia-relacionamentos">
+            <div>
+              <div class="category-card__name">Psicologia e relacionamentos</div>
+              <div class="category-card__count">Ver guias</div>
+            </div>
+            <div class="category-card__bar" aria-hidden="true"></div>
+          </a>
+
+          <a class="card category-card" href="#temas" data-category="ciencia-cultura">
+            <div>
+              <div class="category-card__name">Ciência e cultura</div>
+              <div class="category-card__count">Ver guias</div>
+            </div>
+            <div class="category-card__bar" aria-hidden="true"></div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- FERRAMENTAS (10) ---------- -->
+    <section class="section" id="ferramentas" aria-labelledby="ferramentas-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="ferramentas-title">Ferramentas grátis</h2>
+          <a class="section__link" href="ferramentas.html">Ver todas</a>
+        </div>
+
+        <div class="grid grid--4" id="tools-grid">
+
+          <a class="card tool-card" href="ferramentas.html#curriculo">
+            <div class="tool-card__icon" aria-hidden="true">📄</div>
+            <div>
+              <h3 class="tool-card__name">Currículo</h3>
+              <p class="tool-card__desc">Gera um currículo profissional em segundos.</p>
+            </div>
+          </a>
+
+          <a class="card tool-card" href="ferramentas.html#salario">
+            <div class="tool-card__icon" aria-hidden="true">💰</div>
+            <div>
+              <h3 class="tool-card__name">Salário</h3>
+              <p class="tool-card__desc">Calcula o teu salário líquido a partir do bruto.</p>
+            </div>
+          </a>
+
+          <a class="card tool-card" href="ferramentas.html#poupanca">
+            <div class="tool-card__icon" aria-hidden="true">🏦</div>
+            <div>
+              <h3 class="tool-card__name">Poupança</h3>
+              <p class="tool-card__desc">Descobre quanto podes poupar por mês.</p>
+            </div>
+          </a>
+
+          <a class="card tool-card" href="ferramentas.html#imc">
+            <div class="tool-card__icon" aria-hidden="true">⚖️</div>
+            <div>
+              <h3 class="tool-card__name">IMC</h3>
+              <p class="tool-card__desc">Calcula o teu índice de massa corporal.</p>
+            </div>
+          </a>
+
+          <a class="card tool-card" href="ferramentas.html#plano-estudos">
+            <div class="tool-card__icon" aria-hidden="true">📚</div>
+            <div>
+              <h3 class="tool-card__name">Plano de estudos</h3>
+              <p class="tool-card__desc">Organiza o teu estudo em semanas.</p>
+            </div>
+          </a>
+
+          <a class="card tool-card" href="ferramentas.html#ideia-negocio">
+            <div class="tool-card__icon" aria-hidden="true">💡</div>
+            <div>
+              <h3 class="tool-card__name">Ideia de negócio</h3>
+              <p class="tool-card__desc">Gera ideias de negócio adaptadas ao teu perfil.</p>
+            </div>
+          </a>
+
+          <a class="card tool-card" href="ferramentas.html#prompts">
+            <div class="tool-card__icon" aria-hidden="true">💬</div>
+            <div>
+              <h3 class="tool-card__name">Prompts</h3>
+              <p class="tool-card__desc">Prompts prontos para IA, organizados por tema.</p>
+            </div>
+          </a>
+
+          <a class="card tool-card" href="ferramentas.html#senha-forte">
+            <div class="tool-card__icon" aria-hidden="true">🔐</div>
+            <div>
+              <h3 class="tool-card__name">Senha forte</h3>
+              <p class="tool-card__desc">Cria palavras-passe seguras em segundos.</p>
+            </div>
+          </a>
+
+          <a class="card tool-card" href="ferramentas.html#conversor">
+            <div class="tool-card__icon" aria-hidden="true">🔄</div>
+            <div>
+              <h3 class="tool-card__name">Conversor</h3>
+              <p class="tool-card__desc">Converte unidades, moedas e medidas.</p>
+            </div>
+          </a>
+
+          <a class="card tool-card" href="ferramentas.html#idade">
+            <div class="tool-card__icon" aria-hidden="true">🎂</div>
+            <div>
+              <h3 class="tool-card__name">Idade</h3>
+              <p class="tool-card__desc">Calcula a tua idade exata em anos, meses e dias.</p>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- ÚLTIMOS TEMAS (app.js preenche a partir do books.json) ---------- -->
+    <section class="section" id="temas" aria-labelledby="temas-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="temas-title">Últimos guias</h2>
+        </div>
+
+        <div class="grid grid--4" id="topics-grid" aria-live="polite" aria-label="Lista de guias"></div>
+      </div>
+    </section>
+
+    <!-- ---------- COMO FUNCIONA (3 passos) ---------- -->
+    <section class="section" id="como-funciona" aria-labelledby="como-funciona-title">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <h2 class="section__title" id="como-funciona-title">Como funciona</h2>
+        </div>
+
+        <div class="grid grid--3" role="list" aria-label="Como funciona o ORBIS">
+
+          <div class="card tool-card" role="listitem">
+            <div class="tool-card__icon" aria-hidden="true">1</div>
+            <div>
+              <h3 class="tool-card__name">Pergunta</h3>
+              <p class="tool-card__desc">Escreve o que queres saber. Sugerimos o guia certo em segundos.</p>
+            </div>
+          </div>
+
+          <div class="card tool-card" role="listitem">
+            <div class="tool-card__icon" aria-hidden="true">2</div>
+            <div>
+              <h3 class="tool-card__name">Lê a resposta</h3>
+              <p class="tool-card__desc">Resposta direta em 2 a 3 frases, seguida de um guia completo com exemplos reais.</p>
+            </div>
+          </div>
+
+          <div class="card tool-card" role="listitem">
+            <div class="tool-card__icon" aria-hidden="true">3</div>
+            <div>
+              <h3 class="tool-card__name">Baixa o PDF</h3>
+              <p class="tool-card__desc">No fim, o guia completo de 15 páginas em PDF, para ler onde quiseres, sem internet.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <div class="footer__brand">
+        <a class="logo" href="index.html" aria-label="ORBIS — Início">
+          <span class="logo__dot" aria-hidden="true"></span>ORBIS
+        </a>
+        <p class="footer__tagline">Tudo o que o mundo procura, num só lugar. Pesquisa, lê a resposta e baixa o guia completo em PDF. Grátis, para sempre.</p>
+      </div>
+
+      <div>
+        <h4 class="footer__col-title">ORBIS</h4>
+        <ul class="footer__list">
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="privacidade.html">Privacidade</a></li>
+          <li><a href="termos.html">Termos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer__col-title">Explorar</h4>
+        <ul class="footer__list">
+          <li><a href="#categorias">Categorias</a></li>
+          <li><a href="ferramentas.html">Ferramentas</a></li>
+          <li><a href="#temas">Últimos guias</a></li>
+          <li><a href="sitemap.xml">Mapa do site</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer__col-title">Partilhar</h4>
+        <ul class="footer__list">
+          <li>
+            <a href="https://wa.me/?text=ORBIS%20%E2%80%94%20Tudo%20o%20que%20o%20mundo%20procura%2C%20num%20s%C3%B3%20lugar." target="_blank" rel="noopener">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      © 2026 ORBIS. Feito para o mundo inteiro. Grátis para sempre.
+    </div>
+  </footer>
+
+  <!-- ============ BOTÃO FLUTUANTE WHATSAPP ============ -->
+  <a
+    class="share-wa"
+    id="whatsapp-share"
+    href="https://wa.me/?text=ORBIS%20%E2%80%94%20Tudo%20o%20que%20o%20mundo%20procura%2C%20num%20s%C3%B3%20lugar."
+    target="_blank"
+    rel="noopener"
+    aria-label="Partilhar o ORBIS no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/>
+    </svg>
+  </a>
+
+</body>
+</html>

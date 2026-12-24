@@ -1,0 +1,42 @@
+{
+  "ia-tecnologia": [
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" }
+  ],
+  "saude-bem-estar": [
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" }
+  ],
+  "negocios-empreendedorismo": [
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" }
+  ],
+  "financas-pessoais": [
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" }
+  ],
+  "desenvolvimento-pessoal": [
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" }
+  ],
+  "educacao-aprendizagem": [
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" }
+  ],
+  "psicologia-relacionamentos": [
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" }
+  ],
+  "ciencia-cultura": [
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" },
+    { "title": "", "channel": "", "youtube_id": "" }
+  ]
+}

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- SEO -->
+  <title>{{TITLE}} | ORBIS</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="author" content="ORBIS">
+  <meta name="robots" content="index,follow">
+
+  <!-- theme-color claro/escuro -->
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+
+  <!-- Canónica -->
+  <link rel="canonical" href="https://orbis.pages.dev/p/{{SLUG}}.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ORBIS">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:title" content="{{TITLE}} | ORBIS">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="https://orbis.pages.dev/p/{{SLUG}}.html">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{TITLE}} | ORBIS">
+  <meta name="twitter:description" content="{{DESCRIPTION}}">
+
+  <!-- Favicon leve (emoji SVG inline) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
+
+  <!-- Estilo (esta página vive em p/) -->
+  <link rel="stylesheet" href="../style.css">
+
+  <!-- Schema.org — Article -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "{{TITLE}}",
+    "description": "{{DESCRIPTION}}",
+    "datePublished": "{{DATE}}",
+    "dateModified": "{{DATE}}",
+    "inLanguage": "pt-PT",
+    "author": { "@type": "Organization", "name": "ORBIS" },
+    "publisher": { "@type": "Organization", "name": "ORBIS" },
+    "mainEntityOfPage": "https://orbis.pages.dev/p/{{SLUG}}.html"
+  }
+  </script>
+
+  <!-- Schema.org — FAQPage ({{FAQ_SCHEMA}} é o array de Question) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": {{FAQ_SCHEMA}}
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Saltar para o conteúdo</a>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="header">
+    <div class="header__inner">
+
+      <a class="logo" href="../index.html" aria-label="ORBIS — Início">
+        <span class="logo__dot" aria-hidden="true"></span>ORBIS
+      </a>
+
+      <div class="header__search">
+        <form class="search" action="../index.html" method="get" role="search">
+          <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            class="search__input"
+            type="search"
+            name="q"
+            placeholder="Pesquisar no ORBIS"
+            aria-label="Pesquisar no ORBIS"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            enterkeyhint="search">
+        </form>
+      </div>
+
+      <div class="header__menu">
+        <a class="menu-button" href="../index.html#categorias" aria-label="Abrir menu">Menu</a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ============ CONTEÚDO ============ -->
+  <main id="main">
+
+    <article class="article">
+      <div class="container container--narrow">
+
+        <!-- Breadcrumb -->
+        <nav class="article__breadcrumb" aria-label="Caminho">
+          <a href="../index.html">Início</a>
+          <span aria-hidden="true">›</span>
+          <a href="../index.html#categorias" data-category="{{CATEGORY_SLUG}}">{{CATEGORY}}</a>
+        </nav>
+
+        <!-- Cabeçalho do artigo -->
+        <header class="article__header">
+          <span class="article__category" data-category="{{CATEGORY_SLUG}}">{{CATEGORY}}</span>
+          <h1 class="article__title">{{TITLE}}</h1>
+          <div class="article__meta">
+            <span>Leitura: {{READING_TIME}}</span>
+            <span aria-hidden="true">•</span>
+            <span>{{DATE}}</span>
+          </div>
+        </header>
+
+        <!-- Layout com índice -->
+        <div class="article__layout article__layout--with-sidebar">
+
+          <aside class="article__sidebar">
+            {{TOC_HTML}}
+          </aside>
+
+          <div class="article__main">
+
+            <!-- Resposta direta -->
+            <p class="article__answer">{{ANSWER}}</p>
+
+            <!-- Conteúdo completo (7 secções: #seccao-1 a #seccao-7) -->
+            <div class="article__body">
+              {{CONTENT}}
+            </div>
+
+            <!-- MONETAG AQUI -->
+            <div class="ad-slot" aria-hidden="true"></div>
+
+            <!-- VIDEO_INICIO -->
+            <section class="video" id="video" aria-label="Vídeo recomendado">
+              <p class="video__title">Vídeo recomendado</p>
+              <div class="video__frame">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/{{VIDEO_ID}}"
+                  title="{{VIDEO_TITLE}}"
+                  loading="lazy"
+                  allowfullscreen
+                  referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              </div>
+            </section>
+            <!-- VIDEO_FIM -->
+
+            <!-- FAQ -->
+            <section class="faq" aria-label="Perguntas frequentes">
+              <h2 class="faq__title">Perguntas frequentes</h2>
+              {{FAQ_HTML}}
+            </section>
+
+            <!-- Caixa dourada do PDF (SÓ NO FIM) -->
+            <section class="download-box" aria-label="Descarregar guia completo em PDF">
+              <p class="download-box__eyebrow">Aprofunda offline</p>
+              <h2 class="download-box__title">Guia completo em PDF, 15 páginas</h2>
+              <p class="download-box__desc">Para baixar e ler sem internet, onde quiseres.</p>
+              <a class="btn-gold" href="{{PDF_EXEIO_URL}}" target="_blank" rel="nofollow noopener">BAIXAR PDF</a>
+              <p class="download-box__meta">15 páginas • A4 • grátis</p>
+            </section>
+
+          </div>
+        </div>
+
+        <!-- Relacionados -->
+        <section class="related" aria-label="Páginas relacionadas">
+          <h2 class="related__title">Também podes gostar</h2>
+          {{RELATED_HTML}}
+        </section>
+
+      </div>
+    </article>
+
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+
+      <div class="footer__brand">
+        <a class="logo" href="../index.html" aria-label="ORBIS — Início">
+          <span class="logo__dot" aria-hidden="true"></span>ORBIS
+        </a>
+        <p class="footer__tagline">Tudo o que o mundo procura, num só lugar. Pesquisa, lê a resposta e baixa o guia completo em PDF. Grátis, para sempre.</p>
+      </div>
+
+      <div>
+        <h4 class="footer__col-title">ORBIS</h4>
+        <ul class="footer__list">
+          <li><a href="../sobre.html">Sobre</a></li>
+          <li><a href="../contacto.html">Contacto</a></li>
+          <li><a href="../privacidade.html">Privacidade</a></li>
+          <li><a href="../termos.html">Termos</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer__col-title">Explorar</h4>
+        <ul class="footer__list">
+          <li><a href="../index.html#categorias">Categorias</a></li>
+          <li><a href="../ferramentas.html">Ferramentas</a></li>
+          <li><a href="../index.html#temas">Últimos guias</a></li>
+          <li><a href="../sitemap.xml">Mapa do site</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer__col-title">Partilhar</h4>
+        <ul class="footer__list">
+          <li>
+            <a href="https://wa.me/?text=ORBIS%20%E2%80%94%20Tudo%20o%20que%20o%20mundo%20procura%2C%20num%20s%C3%B3%20lugar." target="_blank" rel="noopener">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      © 2026 ORBIS. Feito para o mundo inteiro. Grátis para sempre.
+    </div>
+  </footer>
+
+  <!-- ============ BOTÃO FLUTUANTE WHATSAPP ============ -->
+  <a
+    class="share-wa"
+    id="whatsapp-share"
+    href="#"
+    aria-label="Partilhar esta página no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/>
+    </svg>
+  </a>
+
+  <!-- ============ JS MÍNIMO (sem API) ============ -->
+  <script>
+    (function () {
+      // 1. Partilha WhatsApp — título + link atual
+      var btn = document.getElementById('whatsapp-share');
+      if (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          var url = window.location.href;
+          var title = document.title || 'ORBIS';
+          window.open('https://wa.me/?text=' + encodeURIComponent(title + ' — ' + url), '_blank', 'noopener');
+        });
+      }
+
+      // 2. Esconder vídeo se o ID ainda tiver {{ }} ou estiver vazio
+      var video = document.getElementById('video');
+      if (video) {
+        var iframe = video.querySelector('iframe');
+        if (!iframe) {
+          video.classList.add('hide');
+        } else {
+          var src = iframe.getAttribute('src') || '';
+          if (src.indexOf('{{') !== -1) {
+            video.classList.add('hide');
+          }
+        }
+      }
+    })();
+  </script>
+
+</body>
+</html>

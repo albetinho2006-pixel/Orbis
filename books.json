@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 1,
+    "title": "Bem-estar no dia a dia",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/MFPLeOe",
+    "drive": "https://drive.google.com/file/d/1UXY9t84mWPOVVmzy5MZQ0QCASAqQdpCU/view",
+    "excerpt": "Guia completo e gratuito sobre Bem-estar no dia a dia. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 2,
+    "title": "Sono de qualidade",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/Tk9JC5Va",
+    "drive": "https://drive.google.com/file/d/1E2OXDvmy9CCzpDqWafjf6PAexPHVCI9H/view",
+    "excerpt": "Guia completo e gratuito sobre Sono de qualidade. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 3,
+    "title": "Inteligência Artificial",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/cS9vdxYR",
+    "drive": "https://drive.google.com/file/d/1jDIDijWTisMay-M5uUk3qm7E-jMHQcq1/view",
+    "excerpt": "Guia completo e gratuito sobre Inteligência Artificial. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 4,
+    "title": "Como Usar IA Para Aumentar A Produtividade",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/LCa5lzx",
+    "drive": "https://drive.google.com/file/d/1bLlPJTb3hbiGHxVy_zu6AX9b98kAH_pZ/view",
+    "excerpt": "Guia completo e gratuito sobre Como Usar Ia Para Aumentar A Produtividade. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 5,
+    "title": "ChatGPT Na Prática",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/PpPHoG7",
+    "drive": "https://drive.google.com/file/d/1TizS61hgjsN6jEKcIyrpEfAHGb4Xp0PR/view",
+    "excerpt": "Guia completo e gratuito sobre Chatgpt Na Prática. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 6,
+    "title": "Inteligência Artificial",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/U4yXK",
+    "drive": "https://drive.google.com/file/d/12LVzLz0OiIOenG1YwKaLdWMUUn0O7fNV/view",
+    "excerpt": "Guia completo e gratuito sobre Inteligência Artificial. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 7,
+    "title": "Automação Inteligente Para Pequenas Empresas",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/BB6NLIP",
+    "drive": "https://drive.google.com/file/d/1VFQI45Nd-mirVUvUq0z_ba1-2oRHkAe3/view",
+    "excerpt": "Guia completo e gratuito sobre Automação Inteligente Para Pequenas Empresas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 8,
+    "title": "Como Criar Assistentes De IA",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/jxAfkhbl",
+    "drive": "https://drive.google.com/file/d/1Wl8WXd-Gzr7lCsQL7CJYkOuBESjEFtuj/view",
+    "excerpt": "Guia completo e gratuito sobre Como Criar Assistentes De Ia. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 9,
+    "title": "Engenharia De Prompts Avançada",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/pKZfnstH",
+    "drive": "https://drive.google.com/file/d/1dTs0wDdfm96heMcfL2vSwzdcDnvxtM8L/view",
+    "excerpt": "Guia completo e gratuito sobre Engenharia De Prompts Avançada. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 10,
+    "title": "Ia E Programação Para Iniciantes",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/54IL4KH",
+    "drive": "https://drive.google.com/file/d/1zXp852IcKt9lBizBmBIBKhABbwqoYOBd/view",
+    "excerpt": "Guia completo e gratuito sobre Ia E Programação Para Iniciantes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 11,
+    "title": "Aprendizagem Automática Explicada",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/Vn8zyHU1",
+    "drive": "https://drive.google.com/file/d/1S7G2pbNw3n8SwvG_x66ajrD5nYBLeCaw/view",
+    "excerpt": "Guia completo e gratuito sobre Aprendizagem Automática Explicada. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 12,
+    "title": "Dados E Inteligência Artificial",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/P0FB4Pr",
+    "drive": "https://drive.google.com/file/d/1Qh1Yv-5uV3niMmK990VCa3UEjf6CYQHJ/view",
+    "excerpt": "Guia completo e gratuito sobre Dados E Inteligência Artificial. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 13,
+    "title": "Ética E Responsabilidade Na IA",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/ETiysUzs",
+    "drive": "https://drive.google.com/file/d/1JrS97mwsHDoL3X7whVVU86oguNLuzknJ/view",
+    "excerpt": "Guia completo e gratuito sobre Ética E Responsabilidade Na Ia. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 14,
+    "title": "Cibersegurança Para Todos",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/mg9nJN",
+    "drive": "https://drive.google.com/file/d/1ClVMtCrYdaS200Z3_K609SeDUhRnHN30/view",
+    "excerpt": "Guia completo e gratuito sobre Cibersegurança Para Todos. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 15,
+    "title": "Privacidade Digital No Dia A Dia",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/g7pm7gbl",
+    "drive": "https://drive.google.com/file/d/1nMX8oOi9FVbe1qseocnrac2dgEzxEgOD/view",
+    "excerpt": "Guia completo e gratuito sobre Privacidade Digital No Dia A Dia. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 16,
+    "title": "Segurança De Contas E Identidade Digital",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/wcCq",
+    "drive": "https://drive.google.com/file/d/1sZyFec8m3Vuj4IaNSZ0u4yUZNMANNOQ2/view",
+    "excerpt": "Guia completo e gratuito sobre Segurança De Contas E Identidade Digital. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 17,
+    "title": "Computação Em Nuvem: Guia Prático",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/W4tshF15",
+    "drive": "https://drive.google.com/file/d/1YcL5wAvTx2r5uLGwPcAoKCZdI53psjUu/view",
+    "excerpt": "Guia completo e gratuito sobre Computação Em Nuvem: Guia Prático. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 18,
+    "title": "Internet Das Coisas Em Casa E Na Empresa",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/W3NuhF9o",
+    "drive": "https://drive.google.com/file/d/1v3NQuSk31xyPx-z00CB1BAycrR3j2oeL/view",
+    "excerpt": "Guia completo e gratuito sobre Internet Das Coisas Em Casa E Na Empresa. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 19,
+    "title": "Robótica: Fundamentos E Aplicações",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/GEgTSY",
+    "drive": "https://drive.google.com/file/d/1IvQuOqYPUGKOWJhXESOU4KCEoKTFtwBf/view",
+    "excerpt": "Guia completo e gratuito sobre Robótica: Fundamentos E Aplicações. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 20,
+    "title": "Blockchain Sem Complicações",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/621mHUW",
+    "drive": "https://drive.google.com/file/d/1XJpstYhh6OUFu41P8nrJvF7027AdOkIv/view",
+    "excerpt": "Guia completo e gratuito sobre Blockchain Sem Complicações. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 21,
+    "title": "Como Criar Um Site Moderno",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/od6vEhtn",
+    "drive": "https://drive.google.com/file/d/1sznT6wCwMxQwATPhmj2RFMxlaU3V5RbB/view",
+    "excerpt": "Guia completo e gratuito sobre Como Criar Um Site Moderno. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 22,
+    "title": "Aplicações Móveis: Conceitos Essenciais",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/u90bXb",
+    "drive": "https://drive.google.com/file/d/1eSAH3oWhFApfrkxgqkTM7jkisziWSX1M/view",
+    "excerpt": "Guia completo e gratuito sobre Aplicações Móveis: Conceitos Essenciais. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 23,
+    "title": "Ferramentas Digitais Para Trabalhar Melhor",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/jo1DiOmI",
+    "drive": "https://drive.google.com/file/d/1sVQhYXIg2TrBm26MP6blvrunmfTCzwD2/view",
+    "excerpt": "Guia completo e gratuito sobre Ferramentas Digitais Para Trabalhar Melhor. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 24,
+    "title": "Pensamento Computacional Para Iniciantes",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/6XhBpM",
+    "drive": "https://drive.google.com/file/d/1zxlgIFC9Vmi5NZoGnHizZYF1Mrq3Oz2v/view",
+    "excerpt": "Guia completo e gratuito sobre Pensamento Computacional Para Iniciantes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 25,
+    "title": "Análise De Dados Com Ferramentas Acessíveis",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/tDEX92",
+    "drive": "https://drive.google.com/file/d/15DYti0UjkW2SxFCSlyRb4MXgP2KCxnzK/view",
+    "excerpt": "Guia completo e gratuito sobre Análise De Dados Com Ferramentas Acessíveis. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 26,
+    "title": "Ia Generativa: Texto, Imagem E Áudio",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/XyoBj",
+    "drive": "https://drive.google.com/file/d/1H8F25ZTqNsvcNwiosNPD30BCjLL51oik/view",
+    "excerpt": "Guia completo e gratuito sobre Ia Generativa: Texto, Imagem E Áudio. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 27,
+    "title": "Como Avaliar Ferramentas De IA",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/uNA9alPU",
+    "drive": "https://drive.google.com/file/d/1_xlpYgdJEyfW89E5v_bfQRrmCL654wTP/view",
+    "excerpt": "Guia completo e gratuito sobre Como Avaliar Ferramentas De Ia. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 28,
+    "title": "Tecnologia Para Negócios Locais",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/jVMLOml9",
+    "drive": "https://drive.google.com/file/d/1dUH_UtFl3kgCbyKSdU6TTr86k89FXMtT/view",
+    "excerpt": "Guia completo e gratuito sobre Tecnologia Para Negócios Locais. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 29,
+    "title": "Transformação Digital Nas Organizações",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/roO5KvM",
+    "drive": "https://drive.google.com/file/d/1kAxMMwcXM-bQdJ5V5zCzLHxIPEyRI_Nt/view",
+    "excerpt": "Guia completo e gratuito sobre Transformação Digital Nas Organizações. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 30,
+    "title": "Proteção Contra Fraudes Online",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/IDb2K1a",
+    "drive": "https://drive.google.com/file/d/1z8Hsd07zdCztNw7piNDJiyhRq3wISDTN/view",
+    "excerpt": "Guia completo e gratuito sobre Proteção Contra Fraudes Online. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 31,
+    "title": "Gestão De Projetos Tecnológicos",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/pUQ5mlh",
+    "drive": "https://drive.google.com/file/d/1-25JQX5UYMpCNRXMv0BH2BPMSMgc_QiB/view",
+    "excerpt": "Guia completo e gratuito sobre Gestão De Projetos Tecnológicos. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 32,
+    "title": "O Futuro Do Trabalho E Da Tecnologia",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/5iYWV",
+    "drive": "https://drive.google.com/file/d/11Q4nCTlU_OWew0QbtpdJZUs1yFmqmJda/view",
+    "excerpt": "Guia completo e gratuito sobre O Futuro Do Trabalho E Da Tecnologia. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 33,
+    "title": "Realidade Virtual E Aumentada",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/wsCZg",
+    "drive": "https://drive.google.com/file/d/14rhgtFtUw1V6X8kfduxXOLL_Uyq5reQu/view",
+    "excerpt": "Guia completo e gratuito sobre Realidade Virtual E Aumentada. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 34,
+    "title": "Design De Experiência Do Utilizador",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/3O0wvfC",
+    "drive": "https://drive.google.com/file/d/1JiBWc9sE0v1XaOftEo53QlsDMaCtzpe9/view",
+    "excerpt": "Guia completo e gratuito sobre Design De Experiência Do Utilizador. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 35,
+    "title": "Noções De Redes E Internet",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/eXLVxo",
+    "drive": "https://drive.google.com/file/d/1o0V8ejMNKZ_15WIhPbyUNzoOLrFhXFUv/view",
+    "excerpt": "Guia completo e gratuito sobre Noções De Redes E Internet. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 36,
+    "title": "Programação Sem Medo",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/04SApUT",
+    "drive": "https://drive.google.com/file/d/1ncDmW9PYqodg1trI_ye1Gl-u3woGceXo/view",
+    "excerpt": "Guia completo e gratuito sobre Programação Sem Medo. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 37,
+    "title": "Tecnologia Sustentável E Inovação",
+    "category": "IA e tecnologia",
+    "pdf": "https://exe.io/iFmnp",
+    "drive": "https://drive.google.com/file/d/1_lx59drxA8fqoDJW6YtZoAi8dbpW6yUi/view",
+    "excerpt": "Guia completo e gratuito sobre Tecnologia Sustentável E Inovação. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 38,
+    "title": "Como Construir Uma Rotina De Exercício",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/TiGUUxR",
+    "drive": "https://drive.google.com/file/d/1C6favsxIocMUwvyjvFnUxWkkpGU67iIM/view",
+    "excerpt": "Guia completo e gratuito sobre Como Construir Uma Rotina De Exercício. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 39,
+    "title": "Caminhada: Um Hábito Para A Vida",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/IG5DrK6",
+    "drive": "https://drive.google.com/file/d/1Ht-MKWmlVJ9sO_keeypt5no7Xj4tZuWm/view",
+    "excerpt": "Guia completo e gratuito sobre Caminhada: Um Hábito Para A Vida. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 40,
+    "title": "Treino De Força Para Iniciantes",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/Byg40x",
+    "drive": "https://drive.google.com/file/d/1Dn3tro8klW2ZJyebtfGvgIYoOVCaxd40/view",
+    "excerpt": "Guia completo e gratuito sobre Treino De Força Para Iniciantes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 41,
+    "title": "Flexibilidade E Mobilidade Corporal",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/zkPtixN",
+    "drive": "https://drive.google.com/file/d/1vMPks2rYtCIAYtPH3C8BXUXLFRI-eELz/view",
+    "excerpt": "Guia completo e gratuito sobre Flexibilidade E Mobilidade Corporal. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 42,
+    "title": "Saúde Do Coração: Prevenção E Hábitos",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/idcRIM",
+    "drive": "https://drive.google.com/file/d/1kH0_tEfMvQ0SrGdeooKPUFHb2jBFKjXO/view",
+    "excerpt": "Guia completo e gratuito sobre Saúde Do Coração: Prevenção E Hábitos. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 43,
+    "title": "Gestão Do Stress No Quotidiano",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/AUPQmsHP",
+    "drive": "https://drive.google.com/file/d/1EkFCRJ-yLemrsfic3tPf4Ranel8H-Lv1/view",
+    "excerpt": "Guia completo e gratuito sobre Gestão Do Stress No Quotidiano. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 44,
+    "title": "Respiração E Relaxamento",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/lRjdJs",
+    "drive": "https://drive.google.com/file/d/1gb9B0G5MScPRw20HEtFvLUkPGh5GxqDO/view",
+    "excerpt": "Guia completo e gratuito sobre Respiração E Relaxamento. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 45,
+    "title": "Saúde Mental: Cuidados Diários",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/PNNZF",
+    "drive": "https://drive.google.com/file/d/1dABvsxCZNyA9a1cN7l6AFd2dNTMYQA9P/view",
+    "excerpt": "Guia completo e gratuito sobre Saúde Mental: Cuidados Diários. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 46,
+    "title": "Como Criar Hábitos Duradouros",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/fryXdef",
+    "drive": "https://drive.google.com/file/d/1VWyOPfB6xdXy3FJpfk7DBqysoJo2kKDZ/view",
+    "excerpt": "Guia completo e gratuito sobre Como Criar Hábitos Duradouros. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 47,
+    "title": "Hidratação E Saúde",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/NtsG6gSd",
+    "drive": "https://drive.google.com/file/d/1eZL1oHYhGxTLHSDDkl7IsecdBxGJJnvX/view",
+    "excerpt": "Guia completo e gratuito sobre Hidratação E Saúde. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 48,
+    "title": "Alimentação Consciente",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/z0Ah3y",
+    "drive": "https://drive.google.com/file/d/1ExBDc8yLQdoNlUzxy8vaSGDwK0aNujyu/view",
+    "excerpt": "Guia completo e gratuito sobre Alimentação Consciente. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 49,
+    "title": "Sono, Rotina E Recuperação",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/aTnXL8",
+    "drive": "https://drive.google.com/file/d/1NCPu7t7CPShPG3BOsYK81BgT853RLD2H/view",
+    "excerpt": "Guia completo e gratuito sobre Sono, Rotina E Recuperação. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 50,
+    "title": "Bem-Estar No Trabalho",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/YRksedPP",
+    "drive": "https://drive.google.com/file/d/1gblZfoe_8i3qKqaL1YzpuPsFSzPACwvL/view",
+    "excerpt": "Guia completo e gratuito sobre Bem-Estar No Trabalho. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 51,
+    "title": "Saúde Digestiva: Princípios Básicos",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/mKYB9h",
+    "drive": "https://drive.google.com/file/d/1HkU7ZkiTcrhL4GW47Io-u9q0dO-EpGxr/view",
+    "excerpt": "Guia completo e gratuito sobre Saúde Digestiva: Princípios Básicos. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 52,
+    "title": "Envelhecimento Saudável",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/dCqKed",
+    "drive": "https://drive.google.com/file/d/1ma6gvU4071gvPEauGAq-26Jb3v-rgA7Z/view",
+    "excerpt": "Guia completo e gratuito sobre Envelhecimento Saudável. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 53,
+    "title": "Postura E Ergonomia",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/lcyeMd",
+    "drive": "https://drive.google.com/file/d/1FnK_Dhl3S7n9dPJbpQzoPW00zsUw7Ojo/view",
+    "excerpt": "Guia completo e gratuito sobre Postura E Ergonomia. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 54,
+    "title": "Equilíbrio Entre Trabalho E Descanso",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/HyFUbEC",
+    "drive": "https://drive.google.com/file/d/1aDjNm_bmAk1jyO2hmve-87Cjj9z9wdpm/view",
+    "excerpt": "Guia completo e gratuito sobre Equilíbrio Entre Trabalho E Descanso. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 55,
+    "title": "Primeiros Socorros: Noções Essenciais",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/VZt2Vr",
+    "drive": "https://drive.google.com/file/d/1H7V0B9Jw-GCtgM25T5DYnlMOeeTsVk_H/view",
+    "excerpt": "Guia completo e gratuito sobre Primeiros Socorros: Noções Essenciais. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 56,
+    "title": "Saúde Preventiva E Consultas De Rotina",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/wb88hxQf",
+    "drive": "https://drive.google.com/file/d/1FXvffPPs-PgeBxVhH-i_smkZZVvEohje/view",
+    "excerpt": "Guia completo e gratuito sobre Saúde Preventiva E Consultas De Rotina. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 57,
+    "title": "Como Ler Rótulos Alimentares",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/0rEoks",
+    "drive": "https://drive.google.com/file/d/1aRegDhJwsHsxGbIo1D2WtnQ5KfnNkC7N/view",
+    "excerpt": "Guia completo e gratuito sobre Como Ler Rótulos Alimentares. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 58,
+    "title": "Planeamento De Refeições Saudáveis",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/bZgHj9",
+    "drive": "https://drive.google.com/file/d/1VE-e230sYXMTMZoPULnwlapNQCgtSdVy/view",
+    "excerpt": "Guia completo e gratuito sobre Planeamento De Refeições Saudáveis. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 59,
+    "title": "Movimento E Vida Sedentária",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/j7dSLCVk",
+    "drive": "https://drive.google.com/file/d/1CONpIbyZHRzsKCcE9Kahim-wFQpNQK5V/view",
+    "excerpt": "Guia completo e gratuito sobre Movimento E Vida Sedentária. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 60,
+    "title": "Autocuidado Sem Culpa",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/jOIej48",
+    "drive": "https://drive.google.com/file/d/1-BO9Qd7ysUoPgn1RJTCSsvd00vJjg8Yn/view",
+    "excerpt": "Guia completo e gratuito sobre Autocuidado Sem Culpa. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 61,
+    "title": "Saúde E Segurança Na Vida Digital",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/Cizpm3QH",
+    "drive": "https://drive.google.com/file/d/1GA9xOuy7b1OyeaIZlgTfsnAeNQXTHTV5/view",
+    "excerpt": "Guia completo e gratuito sobre Saúde E Segurança Na Vida Digital. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 62,
+    "title": "Hábitos Saudáveis Em Família",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/QjYaFc",
+    "drive": "https://drive.google.com/file/d/1T2-TP9W2oWNCWo7m87PUAUb91yQhNXDk/view",
+    "excerpt": "Guia completo e gratuito sobre Hábitos Saudáveis Em Família. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 63,
+    "title": "Exercício Em Casa Sem Equipamento",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/Ct1S9",
+    "drive": "https://drive.google.com/file/d/1-fliu5-b-NWIjkjPyIsSkPAOApls3A4e/view",
+    "excerpt": "Guia completo e gratuito sobre Exercício Em Casa Sem Equipamento. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 64,
+    "title": "Bem-Estar E Contacto Com A Natureza",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/ScQATfzg",
+    "drive": "https://drive.google.com/file/d/1JJPqEbmdykcdrP1JyBNq6MIk5AtLL-jq/view",
+    "excerpt": "Guia completo e gratuito sobre Bem-Estar E Contacto Com A Natureza. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 65,
+    "title": "Mitos E Factos Sobre Saúde",
+    "category": "Saúde e bem-estar",
+    "pdf": "https://exe.io/PpAZpYbu",
+    "drive": "https://drive.google.com/file/d/1uChjtqKTYRQSRsdx0UVEE7ckCcAcFgrz/view",
+    "excerpt": "Guia completo e gratuito sobre Mitos E Factos Sobre Saúde. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 66,
+    "title": "Como Criar Um Negócio Do Zero",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/Pvd93ChT",
+    "drive": "https://drive.google.com/file/d/1lSvHmQdsOz2XTF9NuVIpK84sp7JdwVCZ/view",
+    "excerpt": "Guia completo e gratuito sobre Como Criar Um Negócio Do Zero. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 67,
+    "title": "Plano De Negócios Simples E Eficaz",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/E51RoOzF",
+    "drive": "https://drive.google.com/file/d/1XxM0glD5h_93bpmwIpnEaq8EncEkvxrl/view",
+    "excerpt": "Guia completo e gratuito sobre Plano De Negócios Simples E Eficaz. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 68,
+    "title": "Pesquisa De Mercado Para Empreendedores",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/JpPaF",
+    "drive": "https://drive.google.com/file/d/14THbKhsZGWK4xAzWzAtSDS3jAza1ni6X/view",
+    "excerpt": "Guia completo e gratuito sobre Pesquisa De Mercado Para Empreendedores. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 69,
+    "title": "Como Validar Uma Ideia De Negócio",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/ZuyOFFQg",
+    "drive": "https://drive.google.com/file/d/1Okb3LZLGQdxPTmXMm0if0cq30pALO94H/view",
+    "excerpt": "Guia completo e gratuito sobre Como Validar Uma Ideia De Negócio. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 70,
+    "title": "Marketing Digital Para Pequenas Empresas",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/aWNAB",
+    "drive": "https://drive.google.com/file/d/10TgOY7COYKs8WX8Ns78QvaJJ4eIB8Ls7/view",
+    "excerpt": "Guia completo e gratuito sobre Marketing Digital Para Pequenas Empresas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 71,
+    "title": "Vendas: Fundamentos E Técnicas",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/nSBI6",
+    "drive": "https://drive.google.com/file/d/1Z4e-f_s-azEFiwTt2xAMJ3J4XLgMmTjL/view",
+    "excerpt": "Guia completo e gratuito sobre Vendas: Fundamentos E Técnicas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 72,
+    "title": "Atendimento Que Fideliza Clientes",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/Cw1NZi7",
+    "drive": "https://drive.google.com/file/d/1oJfoSfJ1UESYQW37vxsjUjlQ-cSjOMbW/view",
+    "excerpt": "Guia completo e gratuito sobre Atendimento Que Fideliza Clientes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 73,
+    "title": "Como Definir Preços E Margens",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/kDsGlg2",
+    "drive": "https://drive.google.com/file/d/1Tz1D5afelJJIh7Fwxk2MmXbcAfMBc9RI/view",
+    "excerpt": "Guia completo e gratuito sobre Como Definir Preços E Margens. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 74,
+    "title": "Gestão De Pequenos Negócios",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/3Ji7o0",
+    "drive": "https://drive.google.com/file/d/1G_y-JIq6kvm4ZoP0tgVo8EwTu-IqHz80/view",
+    "excerpt": "Guia completo e gratuito sobre Gestão De Pequenos Negócios. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 75,
+    "title": "Empreendedorismo Digital",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/G6epxAF",
+    "drive": "https://drive.google.com/file/d/1moQGLnH7sX9uYCvZ5tSAK7ARF3ZzqWJP/view",
+    "excerpt": "Guia completo e gratuito sobre Empreendedorismo Digital. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 76,
+    "title": "Como Criar Uma Marca Forte",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/8x3GXZ6",
+    "drive": "https://drive.google.com/file/d/19B7f-oHk07RXl8v_MBUfCxKg2e145AEu/view",
+    "excerpt": "Guia completo e gratuito sobre Como Criar Uma Marca Forte. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 77,
+    "title": "Estratégia De Conteúdo Para Empresas",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/bCAZPCXc",
+    "drive": "https://drive.google.com/file/d/19ukV_tgRP3NMVsez1KP38c0drNKMOiUx/view",
+    "excerpt": "Guia completo e gratuito sobre Estratégia De Conteúdo Para Empresas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 78,
+    "title": "Negócios Online Com Baixo Investimento",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/23IfzVPS",
+    "drive": "https://drive.google.com/file/d/1eScjvlLhiovobemIX0y3mGetDXyWx-ZX/view",
+    "excerpt": "Guia completo e gratuito sobre Negócios Online Com Baixo Investimento. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 79,
+    "title": "Comércio Eletrónico Para Iniciantes",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/0lMc5oy",
+    "drive": "https://drive.google.com/file/d/1PULcjlGCihkMRXDzuQLyEtyDW2se5Fcg/view",
+    "excerpt": "Guia completo e gratuito sobre Comércio Eletrónico Para Iniciantes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 80,
+    "title": "Como Construir Uma Loja Online",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/XE59ce",
+    "drive": "https://drive.google.com/file/d/1k99uxZic9ynKnZV76eL-gmNu5Q-1_nwY/view",
+    "excerpt": "Guia completo e gratuito sobre Como Construir Uma Loja Online. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 81,
+    "title": "Gestão De Equipas Pequenas",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/UW3Xrz",
+    "drive": "https://drive.google.com/file/d/1B4tQlCntbk0JOrs20-aNwOowY0q1d0S7/view",
+    "excerpt": "Guia completo e gratuito sobre Gestão De Equipas Pequenas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 82,
+    "title": "Liderança Prática Para Empreendedores",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/zTaZj8W",
+    "drive": "https://drive.google.com/file/d/1SAv6b4dDj2PfNFcs7g0W-m3TMUpEDIrE/view",
+    "excerpt": "Guia completo e gratuito sobre Liderança Prática Para Empreendedores. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 83,
+    "title": "Negociação Para Profissionais",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/YI5YvU",
+    "drive": "https://drive.google.com/file/d/1j_XQ2G7iAZEXK1p-tB1e5Pfo8GRtBKSR/view",
+    "excerpt": "Guia completo e gratuito sobre Negociação Para Profissionais. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 84,
+    "title": "Finanças Básicas Para Empresários",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/IpnGin",
+    "drive": "https://drive.google.com/file/d/1rZCBYlqXLBzBfmLLkjVqubG58rgTc_bo/view",
+    "excerpt": "Guia completo e gratuito sobre Finanças Básicas Para Empresários. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 85,
+    "title": "Como Encontrar E Reter Clientes",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/7moeGdwg",
+    "drive": "https://drive.google.com/file/d/1wa8FKMxhaEbKP8nxc7tDeeB_uTx_Akv2/view",
+    "excerpt": "Guia completo e gratuito sobre Como Encontrar E Reter Clientes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 86,
+    "title": "Serviços Freelance Como Negócio",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/81DULKEk",
+    "drive": "https://drive.google.com/file/d/1Yqs2Hpm0vURlPcL0xkSpCPEggsPcOcvi/view",
+    "excerpt": "Guia completo e gratuito sobre Serviços Freelance Como Negócio. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 87,
+    "title": "Consultoria: Como Começar",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/LJ5QK3bk",
+    "drive": "https://drive.google.com/file/d/1td_5r9ju56WUW_Xje9D2ScdRbKvrlEKA/view",
+    "excerpt": "Guia completo e gratuito sobre Consultoria: Como Começar. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 88,
+    "title": "Franchising: O Que Avaliar",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/lfnc0",
+    "drive": "https://drive.google.com/file/d/1F2oWRMbD82_22hdXVmJkjtpusSnH86ZG/view",
+    "excerpt": "Guia completo e gratuito sobre Franchising: O Que Avaliar. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 89,
+    "title": "Exportação Para Pequenas Empresas",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/L6iNob9",
+    "drive": "https://drive.google.com/file/d/1r3D7NnKLutlbD8ozxLr8IhnJkXw9HG5e/view",
+    "excerpt": "Guia completo e gratuito sobre Exportação Para Pequenas Empresas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 90,
+    "title": "Como Preparar Uma Apresentação Comercial",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/xo1zGn",
+    "drive": "https://drive.google.com/file/d/1xhxFfP3-mtNJiy7aGRvLD4TXU9NUDjwK/view",
+    "excerpt": "Guia completo e gratuito sobre Como Preparar Uma Apresentação Comercial. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 91,
+    "title": "Gestão De Tempo Para Empresários",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/XMAPA8",
+    "drive": "https://drive.google.com/file/d/18F34DRih4BfT84rOhw4oNhQmwDKRNH09/view",
+    "excerpt": "Guia completo e gratuito sobre Gestão De Tempo Para Empresários. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 92,
+    "title": "Operações E Processos Empresariais",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/s0r8Zc",
+    "drive": "https://drive.google.com/file/d/1AYI2Msmef2uxp1gZe8JwgKipFy00ZnEO/view",
+    "excerpt": "Guia completo e gratuito sobre Operações E Processos Empresariais. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 93,
+    "title": "Como Medir O Desempenho De Uma Empresa",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/61yRj2Z",
+    "drive": "https://drive.google.com/file/d/1W4MmfRLeJjlJPO7GCmTMO2QFLZ2E7V9f/view",
+    "excerpt": "Guia completo e gratuito sobre Como Medir O Desempenho De Uma Empresa. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 94,
+    "title": "Resolução De Problemas No Negócio",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/dWSmo",
+    "drive": "https://drive.google.com/file/d/1XqGclJA-LOKfF6W6OQchC8V3aRSgs_SL/view",
+    "excerpt": "Guia completo e gratuito sobre Resolução De Problemas No Negócio. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 95,
+    "title": "Inovação E Modelos De Negócio",
+    "category": "Negócios e empreendedorismo",
+    "pdf": "https://exe.io/UxKQq",
+    "drive": "https://drive.google.com/file/d/1RRuOWZYwF3viDQl06Xn8cz_98KHlpgS9/view",
+    "excerpt": "Guia completo e gratuito sobre Inovação E Modelos De Negócio. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 96,
+    "title": "Orçamento Pessoal Passo A Passo",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/swDL5k",
+    "drive": "https://drive.google.com/file/d/1Gt3zcdkv1Xla9H8Jw8UE0j3s-BZ9Lgvp/view",
+    "excerpt": "Guia completo e gratuito sobre Orçamento Pessoal Passo A Passo. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 97,
+    "title": "Como Poupar Com Um Rendimento Limitado",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/HtQVjJJi",
+    "drive": "https://drive.google.com/file/d/1OghKgGDn4nh1gYRPqqqiPmgidZZoiIUM/view",
+    "excerpt": "Guia completo e gratuito sobre Como Poupar Com Um Rendimento Limitado. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 98,
+    "title": "Fundo De Emergência: Como Construir",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/ATFaBIO",
+    "drive": "https://drive.google.com/file/d/1mTK2e0jA4dIu2Rxa80LyqYre73Wx73dO/view",
+    "excerpt": "Guia completo e gratuito sobre Fundo De Emergência: Como Construir. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 99,
+    "title": "Dívidas: Plano Para Recuperar O Controlo",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/rTNxct",
+    "drive": "https://drive.google.com/file/d/1Esp5odqqn3BaTrYFmslxg2tmQHQFkBL3/view",
+    "excerpt": "Guia completo e gratuito sobre Dívidas: Plano Para Recuperar O Controlo. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 100,
+    "title": "Educação Financeira Para Jovens",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/1uOlM88",
+    "drive": "https://drive.google.com/file/d/1QWfm9AoiutCJR23NUYorLlLfWtcGrtML/view",
+    "excerpt": "Guia completo e gratuito sobre Educação Financeira Para Jovens. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 101,
+    "title": "Como Organizar As Finanças Em Casal",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/IPcLbg",
+    "drive": "https://drive.google.com/file/d/1llP-Xj-UOjg1Kqn2kkOfFo6-0zvLsV0M/view",
+    "excerpt": "Guia completo e gratuito sobre Como Organizar As Finanças Em Casal. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 102,
+    "title": "Consumo Inteligente E Compras Conscientes",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/FNKzt",
+    "drive": "https://drive.google.com/file/d/1raueNx6ZhMr0cocj5E3nNBT5jQp6_duX/view",
+    "excerpt": "Guia completo e gratuito sobre Consumo Inteligente E Compras Conscientes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 103,
+    "title": "Bancos, Contas E Cartões: Guia Prático",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/zhLDJvd",
+    "drive": "https://drive.google.com/file/d/1ZxPW2Fv8BC-LB8ZQkxnCbmf75W78LqgB/view",
+    "excerpt": "Guia completo e gratuito sobre Bancos, Contas E Cartões: Guia Prático. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 104,
+    "title": "Juros E Crédito Explicados",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/kv8HG",
+    "drive": "https://drive.google.com/file/d/1VUth1i9WiOCK6CugXTHolgu_QoOMgYxn/view",
+    "excerpt": "Guia completo e gratuito sobre Juros E Crédito Explicados. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 105,
+    "title": "Como Preparar Objetivos Financeiros",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/NCCk5",
+    "drive": "https://drive.google.com/file/d/1fA67NrUc8I8hdk94z3QP1rmJWWDjxZoF/view",
+    "excerpt": "Guia completo e gratuito sobre Como Preparar Objetivos Financeiros. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 106,
+    "title": "Finanças Pessoais Para Trabalhadores Independentes",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/3iJXFM",
+    "drive": "https://drive.google.com/file/d/1swD5L5TD0Fbdeea4l37XOLzQOqgGUwee/view",
+    "excerpt": "Guia completo e gratuito sobre Finanças Pessoais Para Trabalhadores Independentes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 107,
+    "title": "Planeamento Financeiro Familiar",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/FM3pb8",
+    "drive": "https://drive.google.com/file/d/1yOFi3DjaEHj6tpr6pEn2bOEjX0nr_o7W/view",
+    "excerpt": "Guia completo e gratuito sobre Planeamento Financeiro Familiar. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 108,
+    "title": "Como Evitar Fraudes Financeiras",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/EkBQzTuY",
+    "drive": "https://drive.google.com/file/d/1kRnhSaak-sCQ2UDRvT3iLy4EehuFZTzz/view",
+    "excerpt": "Guia completo e gratuito sobre Como Evitar Fraudes Financeiras. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 109,
+    "title": "Investimentos: Conceitos Para Iniciantes",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/BHXoW",
+    "drive": "https://drive.google.com/file/d/1Z93_D5EevtZ8hlXtIGKo63AU8cerXUIg/view",
+    "excerpt": "Guia completo e gratuito sobre Investimentos: Conceitos Para Iniciantes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 110,
+    "title": "Risco E Retorno Sem Mistérios",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/QKUie4v",
+    "drive": "https://drive.google.com/file/d/1ZpjMkzqohNDPKIWht8AVAzg41YdBxDXM/view",
+    "excerpt": "Guia completo e gratuito sobre Risco E Retorno Sem Mistérios. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 111,
+    "title": "Fundos, Ações E Obrigações: Noções Básicas",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/23tN4L4",
+    "drive": "https://drive.google.com/file/d/1GiLU_mMHMIKUPDcLSXW2PB5xd-2975J9/view",
+    "excerpt": "Guia completo e gratuito sobre Fundos, Ações E Obrigações: Noções Básicas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 112,
+    "title": "Inflação E Poder De Compra",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/rLqcGbBg",
+    "drive": "https://drive.google.com/file/d/1JDCefmT__US1CuDEk5AynbI57iqpFDim/view",
+    "excerpt": "Guia completo e gratuito sobre Inflação E Poder De Compra. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 113,
+    "title": "Como Comparar Produtos Financeiros",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/xMRW",
+    "drive": "https://drive.google.com/file/d/1igaWnt-njqeoe0t7aBMzhfJJD1SiMpEa/view",
+    "excerpt": "Guia completo e gratuito sobre Como Comparar Produtos Financeiros. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 114,
+    "title": "Dinheiro E Comportamento",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/64Ut0",
+    "drive": "https://drive.google.com/file/d/1qXCNje3HYanHn29i_yMs6LnHVDla_44n/view",
+    "excerpt": "Guia completo e gratuito sobre Dinheiro E Comportamento. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 115,
+    "title": "Preparação Financeira Para A Reforma",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/FZxD9Ln",
+    "drive": "https://drive.google.com/file/d/1fto6hKo86wOn8y56T1EU0RT_6ZbQsp2i/view",
+    "excerpt": "Guia completo e gratuito sobre Preparação Financeira Para A Reforma. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 116,
+    "title": "Rendimento Extra: Planeamento E Cuidados",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/jxm3O",
+    "drive": "https://drive.google.com/file/d/1FK7GN0KzjzPgQzd-7PoYJZSy_6lWt0ZZ/view",
+    "excerpt": "Guia completo e gratuito sobre Rendimento Extra: Planeamento E Cuidados. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 117,
+    "title": "Como Controlar Despesas Variáveis",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/au6T1Og",
+    "drive": "https://drive.google.com/file/d/19OYjetNgDJfDSoX3ECNJxPG0hAzw84S1/view",
+    "excerpt": "Guia completo e gratuito sobre Como Controlar Despesas Variáveis. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 118,
+    "title": "Finanças Para Estudantes",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/731QUD",
+    "drive": "https://drive.google.com/file/d/1goIqihfYXCKZO_-1wFHZeK12ttMgff4S/view",
+    "excerpt": "Guia completo e gratuito sobre Finanças Para Estudantes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 119,
+    "title": "Impostos Pessoais: Princípios Essenciais",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/xfLdnMi",
+    "drive": "https://drive.google.com/file/d/1qwVxRHtJdrZtoOYS_eiNRsAx_p6OBQbF/view",
+    "excerpt": "Guia completo e gratuito sobre Impostos Pessoais: Princípios Essenciais. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 120,
+    "title": "Metas De Poupança E Disciplina Financeira",
+    "category": "Finanças pessoais",
+    "pdf": "https://exe.io/raTFVrz",
+    "drive": "https://drive.google.com/file/d/15QyUUmjYnUcCX-lQmdcRutZcr7Z1mYxV/view",
+    "excerpt": "Guia completo e gratuito sobre Metas De Poupança E Disciplina Financeira. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 121,
+    "title": "Disciplina Pessoal Sem Perfeccionismo",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/Wh1RPh",
+    "drive": "https://drive.google.com/file/d/16yTukL6Pa0hYYFT21tDIlmx21McSMnfl/view",
+    "excerpt": "Guia completo e gratuito sobre Disciplina Pessoal Sem Perfeccionismo. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 122,
+    "title": "Como Definir Metas Realistas",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/Qr9vjPt",
+    "drive": "https://drive.google.com/file/d/1-NiiFXixZ4JcojVEEVZF8GCMFBg0ZRuk/view",
+    "excerpt": "Guia completo e gratuito sobre Como Definir Metas Realistas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 123,
+    "title": "Gestão Do Tempo Na Prática",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/ylJktu",
+    "drive": "https://drive.google.com/file/d/1JCaNYoBP-5eS-d3b6UmwW_ae6pa7E6xQ/view",
+    "excerpt": "Guia completo e gratuito sobre Gestão Do Tempo Na Prática. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 124,
+    "title": "Como Vencer A Procrastinação",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/4owWsnSC",
+    "drive": "https://drive.google.com/file/d/1KYTB7CD8KkYsQ7jHzirAa3jBPreX_zsk/view",
+    "excerpt": "Guia completo e gratuito sobre Como Vencer A Procrastinação. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 125,
+    "title": "Comunicação Clara E Assertiva",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/xzoFZlS",
+    "drive": "https://drive.google.com/file/d/1lA4rApd37RSXLPbJFCtPxvi0WWKrVJ6e/view",
+    "excerpt": "Guia completo e gratuito sobre Comunicação Clara E Assertiva. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 126,
+    "title": "Confiança E Autoestima Saudável",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/1g3D54K",
+    "drive": "https://drive.google.com/file/d/1Q_2OwynNTcfiK0YypUuHdPhii8il1b_E/view",
+    "excerpt": "Guia completo e gratuito sobre Confiança E Autoestima Saudável. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 127,
+    "title": "Pensamento Crítico No Dia A Dia",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/2hdmUVT",
+    "drive": "https://drive.google.com/file/d/1Vwrtg6OBVEygVzofXWYTLpUkGT66NwlV/view",
+    "excerpt": "Guia completo e gratuito sobre Pensamento Crítico No Dia A Dia. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 128,
+    "title": "Tomada De Decisão Com Clareza",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/TkNsld",
+    "drive": "https://drive.google.com/file/d/1Td9VyTLWkPMs9D9w0vaIUbE4pGhQL4sJ/view",
+    "excerpt": "Guia completo e gratuito sobre Tomada De Decisão Com Clareza. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 129,
+    "title": "Resiliência Perante Mudanças",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/yIzoZ",
+    "drive": "https://drive.google.com/file/d/13_ezmR0_OO1paKJFDFlOHMfClTQW7-nD/view",
+    "excerpt": "Guia completo e gratuito sobre Resiliência Perante Mudanças. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 130,
+    "title": "Como Aprender Mais Depressa",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/j9xtTpU",
+    "drive": "https://drive.google.com/file/d/1zTTtewIntqLolFVZq4OXBKrwoTKYF6vV/view",
+    "excerpt": "Guia completo e gratuito sobre Como Aprender Mais Depressa. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 131,
+    "title": "Criatividade Para Resolver Problemas",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/LdVqO",
+    "drive": "https://drive.google.com/file/d/1NGwb_hnAPivyUXVAiLBmrgsdoYqZGOkw/view",
+    "excerpt": "Guia completo e gratuito sobre Criatividade Para Resolver Problemas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 132,
+    "title": "Organização Pessoal E Digital",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/ZyGqJp",
+    "drive": "https://drive.google.com/file/d/1DSBzNodTFgjDty1dNfwrZ47Ibt2GJNT3/view",
+    "excerpt": "Guia completo e gratuito sobre Organização Pessoal E Digital. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 133,
+    "title": "Como Construir Uma Rotina Produtiva",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/cjOebD",
+    "drive": "https://drive.google.com/file/d/1gXsyfYrl6puOybWPCxUeHp8uP7EAlPsh/view",
+    "excerpt": "Guia completo e gratuito sobre Como Construir Uma Rotina Produtiva. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 134,
+    "title": "Foco E Atenção Num Mundo Distraído",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/dAlOdiS",
+    "drive": "https://drive.google.com/file/d/1ZoMTuGSINNRlpBtldQ8IQlJjOTQR9jPp/view",
+    "excerpt": "Guia completo e gratuito sobre Foco E Atenção Num Mundo Distraído. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 135,
+    "title": "Hábitos E Mudança De Comportamento",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/pEQ8L",
+    "drive": "https://drive.google.com/file/d/1Otf2fzNuRne8UdJUbxsVCNK59c5vIldv/view",
+    "excerpt": "Guia completo e gratuito sobre Hábitos E Mudança De Comportamento. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 136,
+    "title": "Inteligência Emocional Na Prática",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/49jH3Y7",
+    "drive": "https://drive.google.com/file/d/1Bc0hstW6WdItvB_9sfgfOgMaOa2wOfPt/view",
+    "excerpt": "Guia completo e gratuito sobre Inteligência Emocional Na Prática. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 137,
+    "title": "Como Dar E Receber Feedback",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/PHWnmh",
+    "drive": "https://drive.google.com/file/d/1-DdOUbY7oiaaE8zzn5dhDII5uet7NqMI/view",
+    "excerpt": "Guia completo e gratuito sobre Como Dar E Receber Feedback. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 138,
+    "title": "Apresentações Em Público Sem Medo",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/0hwnI",
+    "drive": "https://drive.google.com/file/d/1UvAleM_uRD3y63tizXEzbsVv39qV5EcO/view",
+    "excerpt": "Guia completo e gratuito sobre Apresentações Em Público Sem Medo. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 139,
+    "title": "Escrita Profissional E Clara",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/SAlWdY",
+    "drive": "https://drive.google.com/file/d/1SALwXsLsjiH-utvBztON9rN0JEZqi5xS/view",
+    "excerpt": "Guia completo e gratuito sobre Escrita Profissional E Clara. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 140,
+    "title": "Liderança Pessoal",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/a0jtRd8e",
+    "drive": "https://drive.google.com/file/d/1icg34NlMoK_zCPBkV1ngnXDmbpu3lWx0/view",
+    "excerpt": "Guia completo e gratuito sobre Liderança Pessoal. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 141,
+    "title": "Motivação: O Que Funciona De Verdade",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/8Rgylrt",
+    "drive": "https://drive.google.com/file/d/1Aj07r1geN7OtVt6y3L1MsA8q1RMDEj0j/view",
+    "excerpt": "Guia completo e gratuito sobre Motivação: O Que Funciona De Verdade. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 142,
+    "title": "Como Gerir Prioridades",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/UOLGlo",
+    "drive": "https://drive.google.com/file/d/19t6sGhO_pIP27ZRzdWFMGelQD3eroJfm/view",
+    "excerpt": "Guia completo e gratuito sobre Como Gerir Prioridades. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 143,
+    "title": "Pensamento Estratégico Pessoal",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/ZH8HULT7",
+    "drive": "https://drive.google.com/file/d/1MWiyny9jSeFsFPrlAyzEwurJixq_qBuN/view",
+    "excerpt": "Guia completo e gratuito sobre Pensamento Estratégico Pessoal. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 144,
+    "title": "Autoconhecimento Com Exercícios Práticos",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/gioyuN",
+    "drive": "https://drive.google.com/file/d/1QCys3bRiy0o-NxjWERatGhg5n_RETntG/view",
+    "excerpt": "Guia completo e gratuito sobre Autoconhecimento Com Exercícios Práticos. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 145,
+    "title": "Aprender Ao Longo Da Vida",
+    "category": "Desenvolvimento pessoal",
+    "pdf": "https://exe.io/C4KlZj",
+    "drive": "https://drive.google.com/file/d/1yhP0lGMa1KC92CUpdzrSDFJMyFJonUrN/view",
+    "excerpt": "Guia completo e gratuito sobre Aprender Ao Longo Da Vida. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 146,
+    "title": "Como Estudar Com Eficiência",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/4r8YBJOB",
+    "drive": "https://drive.google.com/file/d/1GLixI0VRJGdx5XnSx82fHkjtLfAWFr94/view",
+    "excerpt": "Guia completo e gratuito sobre Como Estudar Com Eficiência. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 147,
+    "title": "Técnicas De Memorização E Revisão",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/BVJ6rPPh",
+    "drive": "https://drive.google.com/file/d/1u8lfiA0hys1TOe_rKsEDZsMdUHT9vjf2/view",
+    "excerpt": "Guia completo e gratuito sobre Técnicas De Memorização E Revisão. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 148,
+    "title": "Métodos De Aprendizagem Ativa",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/eswe1",
+    "drive": "https://drive.google.com/file/d/1fbUgDYvRwwh-8gQ6aRTghkXIUlmUiX6A/view",
+    "excerpt": "Guia completo e gratuito sobre Métodos De Aprendizagem Ativa. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 149,
+    "title": "Como Preparar Exames",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/xwpVb",
+    "drive": "https://drive.google.com/file/d/1mvxFrS7TZQKBaeOfwYahIIW_kPSfKFJQ/view",
+    "excerpt": "Guia completo e gratuito sobre Como Preparar Exames. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 150,
+    "title": "Leitura Crítica E Compreensão De Textos",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/JnGV088",
+    "drive": "https://drive.google.com/file/d/1bd3fdzziCKY7ArGJ29mGL90mfKjX18ON/view",
+    "excerpt": "Guia completo e gratuito sobre Leitura Crítica E Compreensão De Textos. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 151,
+    "title": "Matemática Para O Quotidiano",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/OjGG8rTY",
+    "drive": "https://drive.google.com/file/d/1HfHIZ3cLtd_4bhYn2ddv4QI_Xg1leCA8/view",
+    "excerpt": "Guia completo e gratuito sobre Matemática Para O Quotidiano. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 152,
+    "title": "Literacia Científica Para Todos",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/XGZLES3V",
+    "drive": "https://drive.google.com/file/d/1CtZ_SRGRVRFUunff-zh3xEsQL0XouueT/view",
+    "excerpt": "Guia completo e gratuito sobre Literacia Científica Para Todos. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 153,
+    "title": "Como Aprender Um Idioma",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/iOwS6m",
+    "drive": "https://drive.google.com/file/d/1QMtatcKgWzj3BCTZkigq552N_LZ8flug/view",
+    "excerpt": "Guia completo e gratuito sobre Como Aprender Um Idioma. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 154,
+    "title": "Escrita Académica Para Iniciantes",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/k4mfT",
+    "drive": "https://drive.google.com/file/d/1A-5omd-hzu1MixVDDV1TYq7tzkGVTOFB/view",
+    "excerpt": "Guia completo e gratuito sobre Escrita Académica Para Iniciantes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 155,
+    "title": "Pesquisa E Avaliação De Fontes",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/y2EFkF",
+    "drive": "https://drive.google.com/file/d/1msTNSwA8utjr3VTH8uVWuBQ8xMnCpu5N/view",
+    "excerpt": "Guia completo e gratuito sobre Pesquisa E Avaliação De Fontes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 156,
+    "title": "Educação Financeira Nas Escolas",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/FFAkk",
+    "drive": "https://drive.google.com/file/d/1zy6p8B5_-HaDW7EgOmhrlLtYISEVgNHW/view",
+    "excerpt": "Guia completo e gratuito sobre Educação Financeira Nas Escolas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 157,
+    "title": "Competências Digitais Essenciais",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/9QV8XOX",
+    "drive": "https://drive.google.com/file/d/1doWkB1RzkmK_qcqlUlUnXqQcUWzqWgP8/view",
+    "excerpt": "Guia completo e gratuito sobre Competências Digitais Essenciais. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 158,
+    "title": "Como Fazer Apontamentos Úteis",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/nh0zh",
+    "drive": "https://drive.google.com/file/d/10Si6JlVVCD9GgRQYekq0O9CdLWhNKoqc/view",
+    "excerpt": "Guia completo e gratuito sobre Como Fazer Apontamentos Úteis. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 159,
+    "title": "Aprendizagem Autónoma Em Casa",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/TCbRN",
+    "drive": "https://drive.google.com/file/d/1s5vi0ypzVzbWbF-KJ_hHQEC_9YdXXQM8/view",
+    "excerpt": "Guia completo e gratuito sobre Aprendizagem Autónoma Em Casa. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 160,
+    "title": "Ensinar Com Projetos Práticos",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/prruFV",
+    "drive": "https://drive.google.com/file/d/1UJUxm9kzHqS9PjmaJ3_4mXdsWr5YDO0P/view",
+    "excerpt": "Guia completo e gratuito sobre Ensinar Com Projetos Práticos. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 161,
+    "title": "Pensamento Lógico E Resolução De Problemas",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/i013KzH",
+    "drive": "https://drive.google.com/file/d/1bJBrXJb_sbVUX3ekxAt2jMqSszlj6i45/view",
+    "excerpt": "Guia completo e gratuito sobre Pensamento Lógico E Resolução De Problemas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 162,
+    "title": "Como Criar Um Plano De Estudos",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/zmCxBBc",
+    "drive": "https://drive.google.com/file/d/1Q2o-dkE-Ku-J-umwmS0Lmjof6MIKS_Xo/view",
+    "excerpt": "Guia completo e gratuito sobre Como Criar Um Plano De Estudos. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 163,
+    "title": "Educação Inclusiva: Princípios E Práticas",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/kb1TCd",
+    "drive": "https://drive.google.com/file/d/1UBGR1eTbbCSj_nI3SF6mDdXdWjEfKzp0/view",
+    "excerpt": "Guia completo e gratuito sobre Educação Inclusiva: Princípios E Práticas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 164,
+    "title": "Aprendizagem Ao Longo Da Vida",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/3EDxY0",
+    "drive": "https://drive.google.com/file/d/1bw6mfIqYxqFwGJU_wNsw4360K3GHAubm/view",
+    "excerpt": "Guia completo e gratuito sobre Aprendizagem Ao Longo Da Vida. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 165,
+    "title": "Competências Para O Século XXI",
+    "category": "Educação e aprendizagem",
+    "pdf": "https://exe.io/bq19dfg",
+    "drive": "https://drive.google.com/file/d/153RQbD3jhv3obADzWoeIz5EWq6yGF2LF/view",
+    "excerpt": "Guia completo e gratuito sobre Competências Para O Século Xxi. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 166,
+    "title": "Comunicação Saudável Nas Relações",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/PqZHAe",
+    "drive": "https://drive.google.com/file/d/1HMr7ZO1hYS6TDfRJBQ-avUX5zD2dqhIz/view",
+    "excerpt": "Guia completo e gratuito sobre Comunicação Saudável Nas Relações. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 167,
+    "title": "Limites Pessoais E Respeito",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/XAlST",
+    "drive": "https://drive.google.com/file/d/1J79r2VkDgUVwkzuV6tAXm2K99Qolnobw/view",
+    "excerpt": "Guia completo e gratuito sobre Limites Pessoais E Respeito. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 168,
+    "title": "Como Resolver Conflitos Com Calma",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/tBHxo",
+    "drive": "https://drive.google.com/file/d/1H1aGYI2WctU0i2XxCaRKplvD4hyW8wYH/view",
+    "excerpt": "Guia completo e gratuito sobre Como Resolver Conflitos Com Calma. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 169,
+    "title": "Escuta Ativa E Empatia",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/EBDMQ",
+    "drive": "https://drive.google.com/file/d/1IenJkO8ZZPHqsM8Kv8oNuRdHDnTW9bmy/view",
+    "excerpt": "Guia completo e gratuito sobre Escuta Ativa E Empatia. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 170,
+    "title": "Amizades Saudáveis Na Vida Adulta",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/8CDCa",
+    "drive": "https://drive.google.com/file/d/1hK5muHLiALhNfF0R8dfSE5NPMg-dCXIq/view",
+    "excerpt": "Guia completo e gratuito sobre Amizades Saudáveis Na Vida Adulta. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 171,
+    "title": "Relacionamentos E Confiança",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/cDd9U25N",
+    "drive": "https://drive.google.com/file/d/1i40xtIIzmkZsOdTDY5LZC71RfVlv9nEL/view",
+    "excerpt": "Guia completo e gratuito sobre Relacionamentos E Confiança. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 172,
+    "title": "Psicologia Das Decisões Quotidianas",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/ZYkIAJ",
+    "drive": "https://drive.google.com/file/d/1AtWXDbjvgpllZKxC9LGu22KurTum-IsW/view",
+    "excerpt": "Guia completo e gratuito sobre Psicologia Das Decisões Quotidianas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 173,
+    "title": "Como Lidar Com Mudanças Na Vida",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/xx8OQ",
+    "drive": "https://drive.google.com/file/d/1038Bfa8CeW7GL3vumhpe3kisRvE0drNc/view",
+    "excerpt": "Guia completo e gratuito sobre Como Lidar Com Mudanças Na Vida. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 174,
+    "title": "Autoconhecimento E Emoções",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/6NXd3S3p",
+    "drive": "https://drive.google.com/file/d/1C1jeVi4ywiKG1BwY8DvLBSQWeB8NkVdx/view",
+    "excerpt": "Guia completo e gratuito sobre Autoconhecimento E Emoções. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 175,
+    "title": "Família: Diálogo Entre Gerações",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/7yQ0R",
+    "drive": "https://drive.google.com/file/d/1mXQE8nzvhAr44wnJDQjaNZirnUw_7O66/view",
+    "excerpt": "Guia completo e gratuito sobre Família: Diálogo Entre Gerações. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 176,
+    "title": "Relações No Ambiente De Trabalho",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/KRX9ge7f",
+    "drive": "https://drive.google.com/file/d/1KsVki1XP2N_db6HRUSuhcnZmAaQAHQgf/view",
+    "excerpt": "Guia completo e gratuito sobre Relações No Ambiente De Trabalho. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 177,
+    "title": "Como Reconhecer Manipulação Emocional",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/7SHEwwDq",
+    "drive": "https://drive.google.com/file/d/1TdQWBkXAZ8BlO3Chr-Z8PWhvR-Ou7eXY/view",
+    "excerpt": "Guia completo e gratuito sobre Como Reconhecer Manipulação Emocional. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 178,
+    "title": "Solidão E Ligação Social",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/XYSAxygs",
+    "drive": "https://drive.google.com/file/d/1psZ8adX6oWsFIRj8vZSq7HXQL3u0mstA/view",
+    "excerpt": "Guia completo e gratuito sobre Solidão E Ligação Social. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 179,
+    "title": "Parentalidade: Comunicação E Rotinas",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/MZR0EVNq",
+    "drive": "https://drive.google.com/file/d/17s9W62AewNCv7JOIjTF5sRPL5E43EWv8/view",
+    "excerpt": "Guia completo e gratuito sobre Parentalidade: Comunicação E Rotinas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 180,
+    "title": "Bem-Estar Emocional E Procura De Ajuda",
+    "category": "Psicologia e relacionamentos",
+    "pdf": "https://exe.io/bxFrc5",
+    "drive": "https://drive.google.com/file/d/1O94zEQCfMbpQmsccxBX435OZ2KQ43mLt/view",
+    "excerpt": "Guia completo e gratuito sobre Bem-Estar Emocional E Procura De Ajuda. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 181,
+    "title": "Como Funciona O Clima Da Terra",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/oOdQI",
+    "drive": "https://drive.google.com/file/d/1APAdFAwqbeIwhjJfwDItMR9DrB3Vd-ap/view",
+    "excerpt": "Guia completo e gratuito sobre Como Funciona O Clima Da Terra. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 182,
+    "title": "Biodiversidade E Conservação",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/MsIC8T9",
+    "drive": "https://drive.google.com/file/d/1P1DCkQrwXUfDbpj_uCu0_DVuGRRH7Qie/view",
+    "excerpt": "Guia completo e gratuito sobre Biodiversidade E Conservação. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 183,
+    "title": "Energia Limpa Para Iniciantes",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/t04N9i",
+    "drive": "https://drive.google.com/file/d/1S2N5e8W45MZeeDW7y6H9Y7na-NoqlJpa/view",
+    "excerpt": "Guia completo e gratuito sobre Energia Limpa Para Iniciantes. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 184,
+    "title": "Ciência Dos Alimentos",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/UyK3ii",
+    "drive": "https://drive.google.com/file/d/1xeacx2Nd8DddO_XUH91DM77LpySvO76g/view",
+    "excerpt": "Guia completo e gratuito sobre Ciência Dos Alimentos. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 185,
+    "title": "Água: Recurso Essencial",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/fMFUXWQl",
+    "drive": "https://drive.google.com/file/d/1KCywnlbD1R9dFuVD7rOfeiru1dlyBq1l/view",
+    "excerpt": "Guia completo e gratuito sobre Água: Recurso Essencial. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 186,
+    "title": "Astronomia Para Curiosos",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/VTJk81Gj",
+    "drive": "https://drive.google.com/file/d/11AR-yQsl6rKIFcO_h0JOKGVm_lsSDY8R/view",
+    "excerpt": "Guia completo e gratuito sobre Astronomia Para Curiosos. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 187,
+    "title": "O Corpo Humano Em Linguagem Simples",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/TBDVbAxI",
+    "drive": "https://drive.google.com/file/d/1tzZOAp5HB6nFRvnYhJdvSbbu0P1bN6Tq/view",
+    "excerpt": "Guia completo e gratuito sobre O Corpo Humano Em Linguagem Simples. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 188,
+    "title": "Consumo Sustentável No Dia A Dia",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/gYVIbpW",
+    "drive": "https://drive.google.com/file/d/17s3mTZ2MmGIugnOsYve6QLWpNdTJLxuL/view",
+    "excerpt": "Guia completo e gratuito sobre Consumo Sustentável No Dia A Dia. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 189,
+    "title": "Vida Urbana E Cidades Sustentáveis",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/6TDOB06",
+    "drive": "https://drive.google.com/file/d/1fB_uOIYLSugiNhrOomolnib7V6179u8s/view",
+    "excerpt": "Guia completo e gratuito sobre Vida Urbana E Cidades Sustentáveis. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 190,
+    "title": "Pensamento Científico E Evidência",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/6GnUxFkL",
+    "drive": "https://drive.google.com/file/d/1KMJXBw1SAfExElB1NKHyH9jivyKrA3r0/view",
+    "excerpt": "Guia completo e gratuito sobre Pensamento Científico E Evidência. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 191,
+    "title": "Literacia Mediática E Desinformação",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/6UDIICb",
+    "drive": "https://drive.google.com/file/d/148CuCC-fsqI7wZd91XzFd6qNnrTVdHtI/view",
+    "excerpt": "Guia completo e gratuito sobre Literacia Mediática E Desinformação. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 192,
+    "title": "História Das Grandes Invenções",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/V0WuO0og",
+    "drive": "https://drive.google.com/file/d/1L1nFe1rkWwGFoT0Traa2b7zSD7atNIrO/view",
+    "excerpt": "Guia completo e gratuito sobre História Das Grandes Invenções. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 193,
+    "title": "Cultura Digital E Sociedade",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/dsOF8fa",
+    "drive": "https://drive.google.com/file/d/1WYjXW9Thqvftrkao8MbeRGGRbnpgrihX/view",
+    "excerpt": "Guia completo e gratuito sobre Cultura Digital E Sociedade. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 194,
+    "title": "Migrações E Mundo Contemporâneo",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/dPj2eXH",
+    "drive": "https://drive.google.com/file/d/13RTJN5zSZkGBQJVx0C_xEfwhE-neRmqy/view",
+    "excerpt": "Guia completo e gratuito sobre Migrações E Mundo Contemporâneo. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 195,
+    "title": "Turismo Responsável E Comunidades",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/kF7uy",
+    "drive": "https://drive.google.com/file/d/1iM94JE4r50hlOUFBMSBnuhbOIzIjGbTj/view",
+    "excerpt": "Guia completo e gratuito sobre Turismo Responsável E Comunidades. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 196,
+    "title": "Diversidade Cultural E Diálogo",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/Afqud",
+    "drive": "https://drive.google.com/file/d/1eLcQhGc0e6IajzSQTCKyfUwUqIsp9iiy/view",
+    "excerpt": "Guia completo e gratuito sobre Diversidade Cultural E Diálogo. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 197,
+    "title": "Economia Criativa E Novas Profissões",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/Bt9uf",
+    "drive": "https://drive.google.com/file/d/1Z_zx--l70iISMlH19bMrJY3K8RflzEga/view",
+    "excerpt": "Guia completo e gratuito sobre Economia Criativa E Novas Profissões. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 198,
+    "title": "O Trabalho Na Economia De Plataformas",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/thKol",
+    "drive": "https://drive.google.com/file/d/1YnFMl0ijYZ6TFbw4X-Ux6ZZcxiJmUBUE/view",
+    "excerpt": "Guia completo e gratuito sobre O Trabalho Na Economia De Plataformas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 199,
+    "title": "Desafios Globais Do Século XXI",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/DddL6p",
+    "drive": "https://drive.google.com/file/d/14mTZ7EiJkQy3Ggzi09LkC0FJOZyN8CcW/view",
+    "excerpt": "Guia completo e gratuito sobre Desafios Globais Do Século Xxi. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  },
+  {
+    "id": 200,
+    "title": "Como Interpretar Notícias E Estatísticas",
+    "category": "Ciência e cultura",
+    "pdf": "https://exe.io/6LxG9NLp",
+    "drive": "https://drive.google.com/file/d/1sfaR1d9WB1FeLypYp55-sTEshp8DNMgy/view",
+    "excerpt": "Guia completo e gratuito sobre Como Interpretar Notícias E Estatísticas. Resposta rapida, 7 dicas praticas e PDF para baixar."
+  }
+]
