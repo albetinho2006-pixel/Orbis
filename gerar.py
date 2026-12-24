@@ -3,7 +3,9 @@
 """
 ORBIS — gerar.py
 
-Duas fases, por esta ordem:
+Três fases, por esta ordem:
+0. PASTA: lê a pasta pública ORBIS-ENTRADA no Drive e acrescenta ao
+   books.json os PDFs que ainda não lá estão.
 1. NOVAS: gera p/ para livros que ainda não têm página (máx. 50 por execução),
    já com botão exe.io. Salta as que já existem.
 2. ANTIGAS: em páginas que já existem em p/ e ainda apontam para o Drive no
@@ -55,6 +57,7 @@ VIDEOS_FILE = "videos.json"
 OUTPUT_DIR = "p"
 SITEMAP_FILE = "sitemap.xml"
 SITE_URL = "https://orbis.pages.dev"
+PASTA_ENTRADA_ID = "120h6lYjeN9IBRHrYUxBaix07OBzFg9hH"
 
 MAX_NEW_PER_RUN = 50
 EXEIO_API_URL = "https://exe.io/api"
@@ -88,9 +91,6 @@ def slugify(text):
     return s or "sem-titulo"
 
 def category_slugify(text):
-    """Slug de categoria: usa slugify e remove '-e-' do meio.
-    Ex: 'Saúde e bem-estar' -> 'saude-bem-estar'
-    """
     s = slugify(text)
     s = re.sub(r"-e-", "-", s)
     return s
@@ -153,7 +153,6 @@ def download_pdf(file_id, timeout=DRIVE_TIMEOUT, retries=DRIVE_RETRIES):
             if "application/pdf" in ct or "application/octet-stream" in ct:
                 return r.content
             if "text/html" in ct:
-                # Aviso de vírus / ficheiro grande
                 r2 = session.get(base + "&confirm=t", stream=True, timeout=timeout)
                 if r2.status_code == 200:
                     ct2 = (r2.headers.get("Content-Type") or "").lower()
@@ -175,12 +174,69 @@ def download_pdf(file_id, timeout=DRIVE_TIMEOUT, retries=DRIVE_RETRIES):
             time.sleep(2)
     return None
 
+def listar_pdfs_pasta():
+    """Lista os PDFs da pasta pública. Devolve [(file_id, nome), ...]."""
+    url = "https://drive.google.com/embeddedfolderview?id=" + PASTA_ENTRADA_ID + "#list"
+    try:
+        r = requests.get(url, timeout=DRIVE_TIMEOUT)
+        if r.status_code != 200:
+            print("AVISO: pasta devolveu HTTP " + str(r.status_code))
+            return []
+        pagina = r.text
+    except Exception as e:
+        print("AVISO: nao consegui ler a pasta: " + str(e))
+        return []
+    ficheiros = []
+    vistos = set()
+    for file_id, nome in re.findall(
+        r'id="entry-([\w-]+)".*?flip-entry-title">([^<]+)<', pagina, re.S
+    ):
+        nome = html_lib.unescape(nome).strip()
+        if nome.lower().endswith(".pdf") and file_id not in vistos:
+            vistos.add(file_id)
+            ficheiros.append((file_id, nome))
+    return ficheiros
+
+def sincronizar_pasta(books):
+    """Acrescenta ao books os PDFs da pasta que ainda não lá estão."""
+    conhecidos = set()
+    for b in books:
+        for campo in ("drive", "pdf"):
+            fid = extract_drive_id(b.get(campo) or "")
+            if fid:
+                conhecidos.add(fid)
+    maior_id = 0
+    for b in books:
+        try:
+            maior_id = max(maior_id, int(b.get("id") or 0))
+        except (TypeError, ValueError):
+            pass
+    proximo_id = maior_id + 1
+    novos = 0
+    for file_id, nome in listar_pdfs_pasta():
+        if file_id in conhecidos:
+            continue
+        titulo = re.sub(r"\.pdf$", "", nome, flags=re.I)
+        titulo = titulo.replace("_", " ").replace("-", " ").strip()
+        titulo = re.sub(r"\s+", " ", titulo) or "Sem titulo"
+        books.append({
+            "id": proximo_id,
+            "title": titulo,
+            "category": "Geral",
+            "drive": "https://drive.google.com/file/d/" + file_id + "/view",
+        })
+        conhecidos.add(file_id)
+        print("[PASTA] novo: " + titulo)
+        proximo_id += 1
+        novos += 1
+    print("PDFs novos da pasta: " + str(novos))
+    return books
+
 # ------------------------------------------------------------
 # exe.io
 # ------------------------------------------------------------
 
 def shorten_exeio(target_url, api_key):
-    """Cria link exe.io. Devolve o link ou None em caso de falha."""
     if not api_key or not target_url:
         return None
     try:
@@ -192,7 +248,6 @@ def shorten_exeio(target_url, api_key):
         )
         if r.status_code not in (200, 201, 301, 302):
             return None
-        # Tenta JSON
         try:
             data = r.json()
         except Exception:
@@ -310,6 +365,245 @@ def build_sections(paragraphs, max_sections=MAX_SECTIONS):
     sections = []
     idx = 0
     for i in range(n):
+        chunk = paragraphs[idx:] if i == n - 1 else paragraphs[idx:idx + per]
+        idx += per
+        if not chunk:
+            continue
+        heading = first_sentence(chunk[0], 70)
+        if len(heading) < 8:
+            heading = "Parte " + str(i + 1)
+        sections.append({"heading": heading, "body": chunk})
+    return sections
+
+def build_content_html(sections):
+    parts = []
+    for i, s in enumerate(sections, start=1):
+        parts.append('<h2 id="seccao-' + str(i) + '">' + html_escape(s["heading"]) + "</h2>")
+        for p in s["body"]:
+            parts.append("<p>" + html_escape(p) + "</p>")
+    return "\n".join(parts)
+
+def build_toc_html(sections):
+    if not sections:
+        return ""
+    items = ""
+    for i, s in enumerate(sections, start=1):
+        items += '<li><a href="#seccao-' + str(i) + '">' + html_escape(s["heading"]) + "</a></li>"
+    return (
+        '<nav class="toc" aria-label="Índice do guia">'
+        '<p class="toc__title">Neste guia</p>'
+        '<ol class="toc__list">' + items + "</ol>"
+        "</nav>"
+    )
+
+def build_faq(title, category_slug, sections):
+    q1 = "O que devo saber sobre " + title + "?"
+    q2 = CATEGORY_TEMPLATES.get(category_slug, "Quais são os pontos principais?")
+    q3 = "Como aplicar na prática?"
+    q4 = "Quais erros evitar?"
+    q5 = "Onde encontrar mais informação?"
+
+    def sec_answer(i, fallback):
+        if i < len(sections) and sections[i]["body"]:
+            return first_sentence(sections[i]["body"][0], 300)
+        return fallback
+
+    a1 = ""
+    if sections and sections[0]["body"]:
+        a1 = first_two_sentences(sections[0]["body"][0])
+    if not a1:
+        a1 = "Consulta o guia completo em PDF no fim desta página."
+
+    return [
+        (q1, a1),
+        (q2, sec_answer(1, a1)),
+        (q3, sec_answer(2, a1)),
+        (q4, sec_answer(3, a1)),
+        (q5, "No fim desta página podes baixar o guia completo em PDF de 15 páginas, para ler sem internet."),
+    ]
+
+def build_faq_html(faqs):
+    parts = []
+    for q, a in faqs:
+        parts.append(
+            '<details class="faq__item">'
+            "<summary>" + html_escape(q) + "</summary>"
+            '<div class="faq__answer">' + html_escape(a) + "</div>"
+            "</details>"
+        )
+    return "\n".join(parts)
+
+def build_faq_schema(faqs):
+    items = []
+    for q, a in faqs:
+        items.append({
+            "@type": "Question",
+            "name": q,
+            "acceptedAnswer": {"@type": "Answer", "text": a},
+        })
+    s = json.dumps(items, ensure_ascii=False)
+    return s.replace("</", "<\\/")
+
+def build_description(answer, fallback_text):
+    src = (answer or fallback_text or "").strip()
+    if not src:
+        return ""
+    if len(src) <= 150:
+        return src
+    cut = src[:150]
+    if " " in cut:
+        cut = cut.rsplit(" ", 1)[0]
+    return cut.rstrip(".,;:") + "…"
+
+def build_reading_time(text):
+    words = len((text or "").split())
+    minutes = max(1, round(words / WORDS_PER_MINUTE))
+    return str(minutes) + " min"
+
+def build_related_html(books, current_idx, current_category):
+    same = []
+    same_ids = set()
+    for i, b in enumerate(books):
+        if i == current_idx or i in same_ids:
+            continue
+        if b.get("_category_slug") == current_category:
+            same.append(b)
+            same_ids.add(i)
+        if len(same) >= 4:
+            break
+    if len(same) < 4:
+        for i, b in enumerate(books):
+            if i == current_idx or i in same_ids:
+                continue
+            same.append(b)
+            same_ids.add(i)
+            if len(same) >= 4:
+                break
+    parts = []
+    for b in same:
+        slug = b.get("_slug") or ""
+        title = b.get("title") or ""
+        cat = b.get("category") or ""
+        exc = b.get("_excerpt_short") or ""
+        parts.append(
+            '<a class="card topic-card" href="../p/' + html_escape(slug) + '.html">'
+            '<div class="topic-card__cover" aria-hidden="true">'
+            '<span class="topic-card__cover-text">' + html_escape(title) + "</span>"
+            "</div>"
+            '<div class="topic-card__body">'
+            '<span class="topic-card__category">' + html_escape(cat) + "</span>"
+            '<h3 class="topic-card__title">' + html_escape(title) + "</h3>"
+            + ('<p class="topic-card__excerpt">' + html_escape(exc) + "</p>" if exc else "")
+            + "</div></a>"
+        )
+    return "\n".join(parts)
+
+def pick_video(videos, category_slug):
+    if not videos or not category_slug:
+        return None
+    for v in videos.get(category_slug, []) or []:
+        if v.get("youtube_id"):
+            return v
+    return None
+
+def remove_video_block(html):
+    return re.sub(
+        r"<!--\s*VIDEO_INICIO\s*-->.*?<!--\s*VIDEO_FIM\s*-->",
+        "",
+        html,
+        flags=re.DOTALL,
+    )
+
+def preprocess_template_for_json(template):
+    def replace_in_block(match):
+        block = match.group(0)
+        block = re.sub(r"\{\{\s*TITLE\s*\}\}", "{{TITLE_JSON}}", block)
+        block = re.sub(r"\{\{\s*DESCRIPTION\s*\}\}", "{{DESCRIPTION_JSON}}", block)
+        return block
+    return re.sub(
+        r'<script type="application/ld\+json">.*?</script>',
+        replace_in_block,
+        template,
+        flags=re.DOTALL,
+    )
+
+def replace_placeholders(template, mapping):
+    out = template
+    for k, v in mapping.items():
+        out = out.replace("{{" + k + "}}", str(v))
+    return out
+
+def find_leftover_placeholders(html):
+    return re.findall(r"\{\{[A-Z0-9_]+\}\}", html or "")
+
+# ------------------------------------------------------------
+# Botão BAIXAR PDF — leitura e troca do href
+# ------------------------------------------------------------
+
+def find_btn_gold_href(html):
+    pattern = re.compile(r'<a\b[^>]*\bclass="[^"]*\bbtn-gold\b[^"]*"[^>]*>', re.IGNORECASE)
+    m = pattern.search(html)
+    if not m:
+        return None, -1, -1, ""
+    anchor = m.group(0)
+    hm = re.search(r'\bhref="([^"]*)"', anchor)
+    if not hm:
+        return None, -1, -1, anchor
+    return hm.group(1), hm.start(1), hm.end(1), anchor
+
+def replace_btn_gold_href(html, new_href):
+    pattern = re.compile(r'<a\b[^>]*\bclass="[^"]*\bbtn-gold\b[^"]*"[^>]*>', re.IGNORECASE)
+    m = pattern.search(html)
+    if not m:
+        return html, None
+    anchor = m.group(0)
+    hm = re.search(r'\bhref="([^"]*)"', anchor)
+    if not hm:
+        return html, None
+    old_href = hm.group(1)
+    new_anchor = anchor[:hm.start(1)] + new_href + anchor[hm.end(1):]
+    new_html = html[:m.start()] + new_anchor + html[m.end():]
+    return new_html, old_href
+
+# ------------------------------------------------------------
+# Geração de uma página nova
+# ------------------------------------------------------------
+
+def generate_new_page(book, books_all, idx, template, videos, today, api_key, shortened_cache):
+    title = (book.get("title") or "").strip() or "Sem título"
+    category = (book.get("category") or "").strip() or "Geral"
+    category_slug = book["_category_slug"]
+    slug = book["_slug"]
+
+    drive_id = extract_drive_id(book.get("drive") or "") or extract_drive_id(book.get("pdf") or "")
+    if not drive_id:
+        return False, "sem ID do Drive", None
+
+    exeio_url = None
+    for field in ("exeio", "pdf"):
+        val = book.get(field) or ""
+        if val and "exe.io" in val:
+            exeio_url = val
+            break
+
+    if not exeio_url:
+        if not api_key:
+            return False, "EXEIO_API_KEY ausente (não dá para gerar com botão exe.io)", None
+        if drive_id in shortened_cache:
+            exeio_url = shortened_cache[drive_id]
+        else:
+            direct = drive_direct_url(drive_id)
+            exeio_url = shorten_exeio(direct, api_key)
+            if not exeio_url:
+                return False, "exe.io falhou", None
+            shortened_cache[drive_id] = exeio_url
+
+    pdf_bytes = download_pdf(drive_id)
+    if not pdf_bytes:
+        return False, "download falhou", exeio_url
+
+    pages = extract_text_pages(pdf_bytes)
+    i in range(n):
         chunk = paragraphs[idx:] if i == n - 1 else paragraphs[idx:idx + per]
         idx += per
         if not chunk:
