@@ -1,0 +1,57 @@
+name: Gerar paginas ORBIS
+
+# Só corre quando carrego no botão (manual).
+# Sem schedule, sem push, sem pull_request.
+on:
+  workflow_dispatch:
+
+# Permissão para o bot escrever no repositório (commit + push).
+permissions:
+  contents: write
+
+# Evita 2 execuções ao mesmo tempo. Se houver uma em curso, a nova espera.
+concurrency:
+  group: gerar-paginas-orbis
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # Checkout do ramo onde o botão foi carregado (normalmente main).
+          # Sem isto, pode ficar em detached HEAD e o push falha.
+          ref: ${{ github.ref_name }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install PyMuPDF requests
+
+      - name: Correr gerador
+        # O relatório do gerar.py aparece todo no log (não escondido).
+        # Se o gerar.py falhar, o workflow fica a vermelho automaticamente.
+        run: python gerar.py
+
+      - name: Guardar alteracoes
+        run: |
+          git config user.name orbis-bot
+          git config user.email orbis-bot@users.noreply.github.com
+          # Adiciona só as pastas/ficheiros que o gerar.py escreve.
+          # O "|| true" evita falhar se p/ ainda não existir (todos os PDFs falharam).
+          git add p 2>/dev/null || true
+          git add books.json 2>/dev/null || true
+          git add sitemap.xml 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Sem alteracoes para guardar."
+          else
+            git commit -m "Gerar paginas ORBIS"
+            git push
+          fi
